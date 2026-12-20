@@ -1,0 +1,54 @@
+# Parâmetros do exercício. Mude aqui, não nos scripts.
+desenho:
+  corte: 50000             # tratado = população <= corte
+  ano_populacao: 2017      # população fixada antes do tratamento (Lei 13.602, jan/2018)
+  anos_pre:  [2014, 2015, 2016, 2017]
+  anos_pos:  [2018, 2019]
+  anos_extensao: [2020]    # só na robustez: dispensa mais forte, mas há Covid
+  corte_fpm: 50941         # primeiro habitante na nova faixa do FPM-Interior
+
+amostra:
+  janela: 20000            # municípios baixados e tratados: corte +/- janela
+  winsor: 0.01             # winsorização por ano, em cada cauda (0 = desligada)
+  min_anos_pre: 2          # mínimo de anos com contas antes e depois
+  min_anos_pos: 1
+
+estimacao:
+  bandas_cv: [5000, 6000, 7000, 8000, 9000, 10000, 11000, 12000, 13000, 14000, 15000]
+  banda_fixa: 10000        # segunda banda nas tabelas
+  placebos: [38000, 40000, 42000, 58000, 60000, 62000]
+  banda_placebo: 7000
+
+download:
+  usar_agregados: true     # estudo principal usa IBGE, Transferegov e TSE de data/base
+  fonte_contas: auto       # auto | finbra | api  (ver README)
+  intervalo_api: 1.05      # segundos entre chamadas (a API aceita 1 por segundo)
+  tentativas: 5
+  baixar_tse: true         # necessário só para a tabela de heterogeneidade
+  urls:
+    ibge: "https://servicodados.ibge.gov.br/api/v3/agregados"
+    siconfi: "https://apidatalake.tesouro.gov.br/ords/siconfi/tt"
+    transferegov: "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov"
+    tse: "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand"
+    tse_ibge: "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip"
+    sidra: "https://apisidra.ibge.gov.br/values"
+    ipca_bcb: "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json"
+    cgu: "https://portaldatransparencia.gov.br/download-de-dados/transferencias"
+    siafi: "https://www.tesourotransparente.gov.br/ckan/dataset/abb968cb-3710-4f85-89cf-875c91b9c7f6/resource/eebb3bc6-9eea-4496-8bcf-304f33155282/download/tabmun.csv"
+    capag: "https://www.tesourotransparente.gov.br/ckan/dataset/9ff93162-409e-48b5-91d9-cf645a47fdfc/resource/9dbb54de-508e-4c25-b10f-f887e214d660/download/capag-municipios-posicao-2026-set-1.xlsx"
+    rtn: "https://www.tesourotransparente.gov.br/ckan/dataset/ab56485b-9c40-4efb-8563-9ce3e1973c4b/resource/527ccdb1-3059-42f3-bf23-b5e3ab4c6dc6/download/seriehistoricaout26.xlsx"
+    ibge2026: "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx"
+
+extensoes:
+  ano_final: 2025
+  anos_pessoal: [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  limite_pessoal: 54
+  bandas_pessoal: [1, 2, 3, 5]
+  # O perfil siconfi usa os códigos abaixo. "todos" faz uma coleta nacional longa.
+  entes: todos
+  anexos: [rgf, rreo, receita, despesa]
+  incluir_parcial_2026: true
+  meses_cgu: todos         # janeiro de 2014 a outubro de 2026
+  eleicoes: [2012, 2016, 2020, 2024]
+  bandas_pop: [900, 2000, 5000, 10000]
+  anos_exposicao: [2017, 2018, 2019]

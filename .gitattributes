@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Dados e resultados ficam byte a byte, para os hashes de outputs/manifesto_dados.csv valerem.
+*.csv -text
+*.rds binary
+*.png binary
+*.pdf binary

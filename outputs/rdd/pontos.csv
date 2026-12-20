@@ -1,0 +1,1441 @@
+lado_id,x,media,n,mes,bruto,figura,painel,grupo
+1,-23.5,-28.4286514365321,1,2015-01-01,18.7279904719567,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-22.5,1.27148959283025,1,2015-02-01,-13.7623321990896,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-21.5,1.58338095191634,1,2015-03-01,2.04775574199364,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-20.5,-15.8479633617747,1,2015-04-01,17.9763504383603,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-19.5,-6.12610971383476,1,2015-05-01,-15.4141434819935,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-18.5,-11.4777968038441,1,2015-06-01,-15.9848451446499,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-17.5,-9.41967776041498,1,2015-07-01,-13.792951775641,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-16.5,-5.76107994654508,1,2015-08-01,-10.1172807061844,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-15.5,0.462309655472112,1,2015-09-01,-12.6660171263749,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-14.5,-57.6743904861022,1,2015-10-01,-23.0707367312312,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-13.5,-24.7830170245668,1,2015-11-01,-36.8504157194081,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-12.5,-52.1330416961578,1,2015-12-01,-105.427921797292,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-11.5,-22.278734407549,1,2016-01-01,24.8779075009398,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-10.5,-27.6213883856621,1,2016-02-01,-42.6552101775819,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-9.5,-13.5506278603297,1,2016-03-01,-13.0862530702524,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-8.5,-19.1771507966935,1,2016-04-01,14.6471630034415,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-7.5,-18.7132787404489,1,2016-05-01,-28.0013125086076,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-6.5,-11.4981561118119,1,2016-06-01,-16.0052044526177,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-5.5,-27.0455909883566,1,2016-07-01,-31.4188650035826,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-4.5,-28.6752707871636,1,2016-08-01,-33.0314715468029,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-3.5,-27.9024070104146,1,2016-09-01,-41.0307337922616,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-2.5,31.668995008864,1,2016-10-01,66.272648763735,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-1.5,-50.1928774866134,1,2016-11-01,-62.2602761814547,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-0.5,-47.4760478283838,1,2016-12-01,-100.770927929518,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,0.5,-18.212294178504,1,2017-01-01,28.9443477299848,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,1.5,-27.1653155550623,1,2017-02-01,-42.1991373469822,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,2.5,-18.4157165824755,1,2017-03-01,-17.9513417923982,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,3.5,-14.1671582953466,1,2017-04-01,19.6571555047884,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,4.5,-37.4716106077422,1,2017-05-01,-46.7596443759009,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,5.5,-27.1408177364161,1,2017-06-01,-31.6478660772219,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,6.5,-27.692512697158,1,2017-07-01,-32.065786712384,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,7.5,-11.6998418031969,1,2017-08-01,-16.0560425628362,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,8.5,-23.0548368952348,1,2017-09-01,-36.1831636770818,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,9.5,-26.5938985334484,1,2017-10-01,8.00975522142264,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,10.5,14.0520564530053,1,2017-11-01,1.98465775816397,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,11.5,20.3316820201595,1,2017-12-01,-32.9631980809747,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,12.5,1.04919863696599,1,2018-01-01,48.2058405454548,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,13.5,-14.9079589953054,1,2018-02-01,-29.9417807872252,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,14.5,-38.5929018098908,1,2018-03-01,-38.1285270198135,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,15.5,-20.3362848045449,1,2018-04-01,13.4880289955901,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,16.5,-7.77025015391437,1,2018-05-01,-17.0582839220731,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,17.5,-20.5171705214482,1,2018-06-01,-25.024218862254,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,18.5,-7.02885168517098,1,2018-07-01,-11.402125700397,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,19.5,-25.6031325517754,1,2018-08-01,-29.9593333114147,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,20.5,-21.7970827960839,1,2018-09-01,-34.9254095779309,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,21.5,-20.2454149931546,1,2018-10-01,14.3582387617164,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,22.5,-12.4735629032468,1,2018-11-01,-24.5409615980881,tempo_primario,Teto de gastos   /   janeiro de 2017,
+2,23.5,5.3273145853801,1,2018-12-01,-47.9675655157541,tempo_primario,Teto de gastos   /   janeiro de 2017,
+1,-23.5,3.08053034302716,1,2022-01-01,96.2035937302234,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-22.5,16.4890156756112,1,2022-02-01,-25.2538085635457,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-21.5,-6.49732744012081,1,2022-03-01,-7.83090846891573,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-20.5,10.029256334506,1,2022-04-01,35.0099906308981,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-19.5,0.148030184719289,1,2022-05-01,-47.2494016500441,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-18.5,42.5320185046088,1,2022-06-01,17.4138744475271,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-17.5,38.294229141536,1,2022-07-01,22.7584573165988,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-16.5,-37.659513005089,1,2022-08-01,-63.0654942705744,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-15.5,1.00764395467098,1,2022-09-01,11.4599840770785,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-14.5,-10.6476601563828,1,2022-10-01,34.6381607272234,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-13.5,-9.47623661710275,1,2022-11-01,-20.1631132349698,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-12.5,11.4096859372671,1,2022-12-01,4.78833811575157,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-11.5,0.475046297653279,1,2023-01-01,93.5981096848495,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-10.5,-5.82588279494907,1,2023-02-01,-47.568707034106,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-9.5,-6.41434407108012,1,2023-03-01,-7.74792509987504,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-8.5,-6.70072312091687,1,2023-04-01,18.2800111754752,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-7.5,-4.27827502130941,1,2023-05-01,-51.6757068560728,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-6.5,-26.8880634484818,1,2023-06-01,-52.0062075055635,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-5.5,-25.8190580224743,1,2023-07-01,-41.3548298474114,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-4.5,-5.27845032927718,1,2023-08-01,-30.6844315947626,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-3.5,3.01026462123978,1,2023-09-01,13.4626047436473,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-2.5,-24.3314416327386,1,2023-10-01,20.9543792508676,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-1.5,-32.8722342890134,1,2023-11-01,-43.5591109068804,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-0.5,-125.400823009869,1,2023-12-01,-132.022170831384,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,0.5,-3.08925251779483,1,2024-01-01,90.0338108694014,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,1.5,-23.7324481385082,1,2024-02-01,-65.4752723776651,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,2.5,0.184295476297069,1,2024-03-01,-1.14928555249785,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,3.5,-12.0327266762337,1,2024-04-01,12.9480076201584,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,4.5,-19.8095335982221,1,2024-05-01,-67.2069654329855,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,5.5,-17.8701520096555,1,2024-06-01,-42.9882960667372,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,6.5,5.72804542656647,1,2024-07-01,-9.80772639837068,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,7.5,0.889634837662818,1,2024-08-01,-24.5163464278226,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,8.5,-16.1468913251816,1,2024-09-01,-5.69455120277408,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,9.5,-0.330211171354129,1,2024-10-01,44.9556097122521,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,10.5,5.77418880918716,1,2024-11-01,-4.91268780867989,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,11.5,32.7852268183209,1,2024-12-01,26.1638789968054,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,12.5,-0.945538835127323,1,2025-01-01,92.1775245520689,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,13.5,7.94505485834204,1,2025-02-01,-33.7977693808149,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,14.5,2.95806994813819,1,2025-03-01,1.62448891934327,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,15.5,-5.71015831138307,1,2025-04-01,19.270575985009,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,16.5,4.88038097352239,1,2025-05-01,-42.517050861241,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,17.5,-21.4782461950235,1,2025-06-01,-46.5963902521052,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,18.5,-46.5527053814417,1,2025-07-01,-62.0884772063788,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,19.5,9.05379397362772,1,2025-08-01,-16.3521872918577,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,20.5,-25.5105974610667,1,2025-09-01,-15.0582573386592,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,21.5,-6.97531293712394,1,2025-10-01,38.3105079464823,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,22.5,-10.3553894879326,1,2025-11-01,-21.0422661057997,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+2,23.5,29.6311929821571,1,2025-12-01,23.0098451606416,tempo_primario,Arcabouço fiscal   /   janeiro de 2024,
+1,-23.5,177.432764087549,1,2015-01-01,178.871206860304,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-22.5,163.915404794579,1,2015-02-01,143.746915335845,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-21.5,160.904857678744,1,2015-03-01,149.67926165314,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-20.5,175.451909723667,1,2015-04-01,166.976223791109,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-19.5,167.143696850918,1,2015-05-01,155.053192417962,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-18.5,171.406403688048,1,2015-06-01,161.282564351632,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-17.5,171.223561102015,1,2015-07-01,175.831733696858,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-16.5,162.691317384602,1,2015-08-01,150.580887159358,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-15.5,157.534295470947,1,2015-09-01,158.534619499426,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-14.5,188.852253802147,1,2015-10-01,176.800536005226,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-13.5,165.961263029888,1,2015-11-01,166.804870163802,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-12.5,214.309977903664,1,2015-12-01,292.665694582108,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-11.5,183.773241214007,1,2016-01-01,185.211683986762,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-10.5,176.218588494448,1,2016-02-01,156.050099035714,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-9.5,166.30647227743,1,2016-03-01,155.080876251826,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-8.5,166.382248638245,1,2016-04-01,157.906562705687,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-7.5,165.884157886678,1,2016-05-01,153.793653453722,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-6.5,163.73796657833,1,2016-06-01,153.614127241914,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-5.5,176.875586864134,1,2016-07-01,181.483759458977,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-4.5,167.339276619273,1,2016-08-01,155.228846394029,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-3.5,171.470455388278,1,2016-09-01,172.470779416757,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-2.5,160.126163123835,1,2016-10-01,148.074445326914,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-1.5,182.354895127342,1,2016-11-01,183.198502261256,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-0.5,173.999114611634,1,2016-12-01,252.354831290078,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,0.5,160.614350075846,1,2017-01-01,162.052792848601,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,1.5,173.023595736968,1,2017-02-01,152.855106278234,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,2.5,169.413527833738,1,2017-03-01,158.187931808134,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,3.5,161.34391574773,1,2017-04-01,152.868229815172,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,4.5,182.535281867109,1,2017-05-01,170.444777434153,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,5.5,179.95467051656,1,2017-06-01,169.830831180144,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,6.5,169.260319591815,1,2017-07-01,173.868492186658,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,7.5,173.581002949766,1,2017-08-01,161.470572724522,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,8.5,177.515675356895,1,2017-09-01,178.515999385374,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,9.5,167.075960447483,1,2017-10-01,155.024242650562,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,10.5,165.0349388569,1,2017-11-01,165.878545990814,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,11.5,153.491664476621,1,2017-12-01,231.847381155065,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,12.5,163.246547910897,1,2018-01-01,164.684990683652,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,13.5,172.15225118084,1,2018-02-01,151.983761722106,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,14.5,188.927919335459,1,2018-03-01,177.702323309855,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,15.5,182.617639934263,1,2018-04-01,174.141954001705,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,16.5,170.475514357736,1,2018-05-01,158.38500992478,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,17.5,171.182547098038,1,2018-06-01,161.058707761622,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,18.5,169.165057241547,1,2018-07-01,173.77322983639,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,19.5,183.155864764407,1,2018-08-01,171.045434539163,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,20.5,180.489972420464,1,2018-09-01,181.490296448943,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,21.5,171.198958181653,1,2018-10-01,159.147240384732,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,22.5,174.145175459522,1,2018-11-01,174.988782593436,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+2,23.5,145.938452400267,1,2018-12-01,224.294169078711,tempo_despesa,Teto de gastos   /   janeiro de 2017,
+1,-23.5,178.772673997423,1,2022-01-01,158.515989577942,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-22.5,179.871998921471,1,2022-02-01,170.265364551948,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-21.5,193.595479974196,1,2022-03-01,179.430594440778,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-20.5,174.786042021052,1,2022-04-01,165.660774483367,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-19.5,168.315142685012,1,2022-05-01,193.912188749605,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-18.5,190.764567071218,1,2022-06-01,210.224512306311,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-17.5,152.193234984295,1,2022-07-01,172.84069288317,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-16.5,231.151856026539,1,2022-08-01,230.267062733397,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-15.5,186.745324783387,1,2022-09-01,165.459049436451,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-14.5,189.905497582966,1,2022-10-01,170.791292736778,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-13.5,187.848183934756,1,2022-11-01,170.572010334129,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-12.5,154.210148792586,1,2022-12-01,200.220618541025,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-11.5,188.255991984101,1,2023-01-01,167.99930756462,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-10.5,177.9906884135,1,2023-02-01,168.384054043977,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-9.5,192.118007296171,1,2023-03-01,177.953121762753,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-8.5,188.302438188171,1,2023-04-01,179.177170650486,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-7.5,194.411461249855,1,2023-05-01,220.008507314448,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-6.5,201.096310693043,1,2023-06-01,220.556255928136,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-5.5,206.210674020654,1,2023-07-01,226.858131919529,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-4.5,186.780467574013,1,2023-08-01,185.895674280871,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-3.5,203.774767497037,1,2023-09-01,182.488492150101,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-2.5,204.846738009062,1,2023-10-01,185.732533162874,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-1.5,217.907738925319,1,2023-11-01,200.631565324692,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-0.5,298.892847737361,1,2023-12-01,344.9033174858,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,0.5,199.740383209381,1,2024-01-01,179.4836987899,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,1.5,224.213156633782,1,2024-02-01,214.606522264259,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,2.5,199.714170397208,1,2024-03-01,185.54928486379,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,3.5,210.524765831619,1,2024-04-01,201.399498293934,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,4.5,225.257162323111,1,2024-05-01,250.854208387704,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,5.5,201.826242025246,1,2024-06-01,221.286187260339,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,6.5,192.618399391579,1,2024-07-01,213.265857290454,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,7.5,190.428658146663,1,2024-08-01,189.543864853521,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,8.5,206.346921416385,1,2024-09-01,185.060646069449,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,9.5,203.531220744576,1,2024-10-01,184.417015898388,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,10.5,205.257153378801,1,2024-11-01,187.980979778174,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,11.5,184.16769172973,1,2024-12-01,230.178161478169,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,12.5,207.658817207947,1,2025-01-01,187.402132788466,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,13.5,197.279063226806,1,2025-02-01,187.672428857283,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,14.5,198.854290324691,1,2025-03-01,184.689404791273,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,15.5,215.595742748132,1,2025-04-01,206.470475210447,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,16.5,206.152263327707,1,2025-05-01,231.7493093923,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,17.5,205.375950592884,1,2025-06-01,224.835895827977,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,18.5,252.96780278257,1,2025-07-01,273.615260681445,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,19.5,200.556170228593,1,2025-08-01,199.671376935451,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,20.5,216.977179075707,1,2025-09-01,195.690903728771,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,21.5,220.487777232621,1,2025-10-01,201.373572386433,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,22.5,212.685198127057,1,2025-11-01,195.40902452643,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+2,23.5,191.354626902964,1,2025-12-01,237.365096651403,tempo_despesa,Arcabouço fiscal   /   janeiro de 2024,
+1,-23.5,26.112783694513,1,2015-01-01,22.6164388959138,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-22.5,19.0526892404087,1,2015-02-01,14.577055656507,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-21.5,17.3224739376618,1,2015-03-01,15.6060532810463,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-20.5,18.4123772751637,1,2015-04-01,15.9439234339453,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-19.5,18.7801420079706,1,2015-05-01,16.3293503953446,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-18.5,19.0460903944126,1,2015-06-01,19.8480082833888,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-17.5,20.6337076701586,1,2015-07-01,18.4895646026165,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-16.5,20.7064776381839,1,2015-08-01,18.6186099285628,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-15.5,20.9825683796469,1,2015-09-01,18.4167119676188,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-14.5,19.5344260940085,1,2015-10-01,17.8795628285612,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-13.5,16.4661307423855,1,2015-11-01,16.2562183794887,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-12.5,9.52759422443085,1,2015-12-01,31.9959636459507,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-11.5,21.9824973506121,1,2016-01-01,18.4861525520129,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-10.5,20.5222510786405,1,2016-02-01,16.0466174947388,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-9.5,17.4615192716935,1,2016-03-01,15.745098615078,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-8.5,21.3773304727796,1,2016-04-01,18.9088766315612,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-7.5,16.6274755062681,1,2016-05-01,14.1766838936421,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-6.5,15.9060679358081,1,2016-06-01,16.7079858247843,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-5.5,17.9804043010614,1,2016-07-01,15.8362612335193,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-4.5,16.7557840858548,1,2016-08-01,14.6679163762337,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-3.5,16.9225510119628,1,2016-09-01,14.3566945999347,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-2.5,16.6678173750799,1,2016-10-01,15.0129541096326,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-1.5,21.5149798347789,1,2016-11-01,21.3050674718821,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-0.5,29.0090098215324,1,2016-12-01,51.4773792430522,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,0.5,10.0683051330567,1,2017-01-01,6.57196033445752,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,1.5,15.8026222150548,1,2017-02-01,11.3269886311531,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,2.5,15.7755176934562,1,2017-03-01,14.0590970368407,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,3.5,12.7819881766607,1,2017-04-01,10.3135343354423,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,4.5,17.86310704236,1,2017-05-01,15.412315429734,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,5.5,14.0176446888288,1,2017-06-01,14.819562577805,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,6.5,14.9311296612602,1,2017-07-01,12.7869865937181,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,7.5,16.4952839084784,1,2017-08-01,14.4074161988573,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,8.5,15.8060730398755,1,2017-09-01,13.2402166278474,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,9.5,16.0148654818005,1,2017-10-01,14.3600022163532,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,10.5,15.0871710592041,1,2017-11-01,14.8772586963073,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,11.5,21.3779464653521,1,2017-12-01,43.846315886872,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,12.5,10.7252764583899,1,2018-01-01,7.22893165979075,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,13.5,13.7559867541665,1,2018-02-01,9.28035317026478,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,14.5,18.8187250371583,1,2018-03-01,17.1023043805428,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,15.5,17.0512266670648,1,2018-04-01,14.5827728258464,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,16.5,16.5968846867692,1,2018-05-01,14.1460930741432,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,17.5,21.1424928760176,1,2018-06-01,21.9444107649938,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,18.5,16.8117409142857,1,2018-07-01,14.6675978467436,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,19.5,16.644123565948,1,2018-08-01,14.5562558563269,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,20.5,17.135163418679,1,2018-09-01,14.5693070066509,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,21.5,18.8739335509743,1,2018-10-01,17.219070285527,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,22.5,18.2674475171938,1,2018-11-01,18.057535154297,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+2,23.5,11.665865293946,1,2018-12-01,34.1342347154658,tempo_discricionarias,Teto de gastos   /   janeiro de 2017,
+1,-23.5,13.5804928444217,1,2022-01-01,3.96404016812925,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-22.5,14.7495758968926,1,2022-02-01,9.31275117204024,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-21.5,15.8785565135443,1,2022-03-01,11.4046901539323,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-20.5,13.748129449831,1,2022-04-01,10.6253433667207,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-19.5,13.11419126785,1,2022-05-01,11.9841779062323,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-18.5,24.1806651724441,1,2022-06-01,28.7215186052977,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-17.5,12.5185801332129,1,2022-07-01,13.7799258630424,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-16.5,33.3157519674846,1,2022-08-01,38.7980564771376,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-15.5,13.2824572486649,1,2022-09-01,10.7339649344755,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-14.5,8.8757603249175,1,2022-10-01,9.043925661742,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-13.5,10.7273831429836,1,2022-11-01,8.96408704956813,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-12.5,9.28905791441318,1,2022-12-01,25.9281205183422,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-11.5,15.6209172410178,1,2023-01-01,6.00446456472541,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-10.5,14.5604727744798,1,2023-02-01,9.12364804962745,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-9.5,17.2416888462273,1,2023-03-01,12.7678224866153,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-8.5,15.6150731653019,1,2023-04-01,12.4922870821916,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-7.5,15.2681566403379,1,2023-05-01,14.1381432787203,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-6.5,13.9001972426039,1,2023-06-01,18.4410506754575,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-5.5,16.7496546391408,1,2023-07-01,18.0110003689703,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-4.5,14.7619977153923,1,2023-08-01,20.2443022250453,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-3.5,17.6397804786471,1,2023-09-01,15.0912881644577,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-2.5,21.73360912747,1,2023-10-01,21.9017744642945,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-1.5,21.9881086118935,1,2023-11-01,20.2248125184781,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-0.5,26.1770198529298,1,2023-12-01,42.8160824568588,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,0.5,16.8319231097361,1,2024-01-01,7.21547043344373,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,1.5,18.7612382437421,1,2024-02-01,13.3244135188898,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,2.5,17.8697899940895,1,2024-03-01,13.3959236344775,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,3.5,18.1217541784949,1,2024-04-01,14.9989680953846,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,4.5,24.3295327951147,1,2024-05-01,23.199519433497,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,5.5,18.7590606718012,1,2024-06-01,23.2999141046548,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,6.5,21.60002469174,1,2024-07-01,22.8613704215695,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,7.5,5.99251070236234,1,2024-08-01,11.4748152120153,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,8.5,13.5658020568696,1,2024-09-01,11.0173097426802,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,9.5,15.1758499562457,1,2024-10-01,15.3440152930702,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,10.5,16.7485971381008,1,2024-11-01,14.9853010446854,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,11.5,15.4071699276911,1,2024-12-01,32.0462325316201,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,12.5,18.6511463132173,1,2025-01-01,9.03469363692491,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,13.5,17.1741998291815,1,2025-02-01,11.7373751043292,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,14.5,14.816458626338,1,2025-03-01,10.342592266726,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,15.5,18.8825444224741,1,2025-04-01,15.7597583393638,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,16.5,14.2166277487024,1,2025-05-01,13.0866143870848,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,17.5,10.6495926010587,1,2025-06-01,15.1904460339123,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,18.5,17.1822634597172,1,2025-07-01,18.4436091895467,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,19.5,14.5412697744747,1,2025-08-01,20.0235742841277,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,20.5,24.6844976114353,1,2025-09-01,22.1360052972459,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,21.5,23.9483252228869,1,2025-10-01,24.1164905597114,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,22.5,20.8304629744452,1,2025-11-01,19.0671668810298,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+2,23.5,19.9823114082921,1,2025-12-01,36.6213740122211,tempo_discricionarias,Arcabouço fiscal   /   janeiro de 2024,
+1,-23.5,149.004112651017,1,2015-01-01,197.59919733226,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-22.5,165.18689438741,1,2015-02-01,129.984583136756,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-21.5,162.48823863066,1,2015-03-01,151.727017395133,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-20.5,159.603946361893,1,2015-04-01,184.95257422947,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-19.5,161.017587137084,1,2015-05-01,139.639048935969,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-18.5,159.928606884205,1,2015-06-01,145.297719206983,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-17.5,161.8038833416,1,2015-07-01,162.038781921217,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-16.5,156.930237438056,1,2015-08-01,140.463606453173,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-15.5,157.996605126419,1,2015-09-01,145.868602373051,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-14.5,131.177863316044,1,2015-10-01,153.729799273994,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-13.5,141.178246005322,1,2015-11-01,129.954454444394,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-12.5,162.176936207507,1,2015-12-01,187.237772784816,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-11.5,161.494506806459,1,2016-01-01,210.089591487702,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-10.5,148.597200108786,1,2016-02-01,113.394888858132,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-9.5,152.755844417101,1,2016-03-01,141.994623181574,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-8.5,147.205097841552,1,2016-04-01,172.553725709129,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-7.5,147.170879146229,1,2016-05-01,125.792340945115,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-6.5,152.239810466519,1,2016-06-01,137.608922789297,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-5.5,149.829995875777,1,2016-07-01,150.064894455394,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-4.5,138.664005832109,1,2016-08-01,122.197374847226,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-3.5,143.568048377864,1,2016-09-01,131.440045624496,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-2.5,191.795158132699,1,2016-10-01,214.347094090649,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-1.5,132.162017640729,1,2016-11-01,120.938226079801,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-0.5,126.523066783251,1,2016-12-01,151.58390336056,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,0.5,142.402055897343,1,2017-01-01,190.997140578586,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,1.5,145.858280181905,1,2017-02-01,110.655968931251,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,2.5,150.997811251263,1,2017-03-01,140.236590015736,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,3.5,147.176757452384,1,2017-04-01,172.525385319961,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,4.5,145.063671259367,1,2017-05-01,123.685133058253,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,5.5,152.813852780144,1,2017-06-01,138.182965102922,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,6.5,141.567806894657,1,2017-07-01,141.802705474274,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,7.5,161.881161146569,1,2017-08-01,145.414530161686,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,8.5,154.46083846166,1,2017-09-01,142.332835708292,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,9.5,140.482061914035,1,2017-10-01,163.033997871985,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,10.5,179.086995309906,1,2017-11-01,167.863203748978,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,11.5,173.823346496781,1,2017-12-01,198.88418307409,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,12.5,164.295746547864,1,2018-01-01,212.890831229107,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,13.5,157.244292185535,1,2018-02-01,122.041980934881,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,14.5,150.335017525568,1,2018-03-01,139.573796290041,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,15.5,162.281355129718,1,2018-04-01,187.629982997295,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,16.5,162.705264203822,1,2018-05-01,141.326726002707,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,17.5,150.66537657659,1,2018-06-01,136.034488899368,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,18.5,162.136205556376,1,2018-07-01,162.371104135993,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,19.5,157.552732212631,1,2018-08-01,141.086101227748,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,20.5,158.69288962438,1,2018-09-01,146.564886871012,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,21.5,150.953543188499,1,2018-10-01,173.505479146449,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,22.5,161.671612556276,1,2018-11-01,150.447820995348,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+2,23.5,151.265766985647,1,2018-12-01,176.326603562956,tempo_receita_liquida,Teto de gastos   /   janeiro de 2017,
+1,-23.5,181.85320434045,1,2022-01-01,254.719583308165,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-22.5,196.361014597083,1,2022-02-01,145.011555988403,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-21.5,187.098152534076,1,2022-03-01,171.599685971863,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-20.5,184.815298355559,1,2022-04-01,200.670765114265,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-19.5,168.463172869731,1,2022-05-01,146.662787099561,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-18.5,233.296585575827,1,2022-06-01,227.638386753838,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-17.5,190.487464125832,1,2022-07-01,195.599150199769,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-16.5,193.49234302145,1,2022-08-01,167.201568462822,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-15.5,187.752968738058,1,2022-09-01,176.91903351353,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-14.5,179.257837426582,1,2022-10-01,205.429453464001,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-13.5,178.371947317653,1,2022-11-01,150.408897099159,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-12.5,165.619834729853,1,2022-12-01,205.008956656777,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-11.5,188.731038281754,1,2023-01-01,261.597417249469,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-10.5,172.164805618551,1,2023-02-01,120.815347009871,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-9.5,185.703663225091,1,2023-03-01,170.205196662878,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-8.5,181.601715067255,1,2023-04-01,197.457181825961,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-7.5,190.133186228545,1,2023-05-01,168.332800458375,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-6.5,174.208247244562,1,2023-06-01,168.550048422573,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-5.5,180.391615998181,1,2023-07-01,185.503302072118,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-4.5,181.502017244736,1,2023-08-01,155.211242686108,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-3.5,206.785032118277,1,2023-09-01,195.951096893749,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-2.5,180.515296376323,1,2023-10-01,206.686912413742,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-1.5,185.035504636306,1,2023-11-01,157.072454417812,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-0.5,173.492024727492,1,2023-12-01,212.881146654416,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,0.5,196.651130691586,1,2024-01-01,269.517509659301,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,1.5,200.480708495274,1,2024-02-01,149.131249886594,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,2.5,199.898465873505,1,2024-03-01,184.399999311292,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,3.5,198.492039155386,1,2024-04-01,214.347505914092,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,4.5,205.447628724889,1,2024-05-01,183.647242954719,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,5.5,183.956090015591,1,2024-06-01,178.297891193602,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,6.5,198.346444818146,1,2024-07-01,203.458130892083,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,7.5,191.318292984327,1,2024-08-01,165.027518425699,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,8.5,190.200030091203,1,2024-09-01,179.366094866675,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,9.5,203.201009573221,1,2024-10-01,229.37262561064,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,10.5,211.031342187989,1,2024-11-01,183.068291969495,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,11.5,216.952918548051,1,2024-12-01,256.342040474975,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,12.5,206.71327837282,1,2025-01-01,279.579657340535,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,13.5,205.224118085148,1,2025-02-01,153.874659476468,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,14.5,201.812360272829,1,2025-03-01,186.313893710616,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,15.5,209.88558443675,1,2025-04-01,225.741051195456,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,16.5,211.032644301229,1,2025-05-01,189.232258531059,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,17.5,183.897704397861,1,2025-06-01,178.239505575872,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,18.5,206.415097401129,1,2025-07-01,211.526783475066,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,19.5,209.609964202221,1,2025-08-01,183.319189643593,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,20.5,191.46658161464,1,2025-09-01,180.632646390112,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,21.5,213.512464295497,1,2025-10-01,239.684080332916,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,22.5,202.329808639124,1,2025-11-01,174.36675842063,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+2,23.5,220.985819885121,1,2025-12-01,260.374941812045,tempo_receita_liquida,Arcabouço fiscal   /   janeiro de 2024,
+1,-23.5,36.0557621214344,1,2015-01-01,37.5107692542413,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-22.5,30.2594732130406,1,2015-02-01,39.7252551882728,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-21.5,31.9833200734355,1,2015-03-01,26.5086138216083,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-20.5,31.1105773912914,1,2015-04-01,28.2275331299408,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-19.5,30.9161426753069,1,2015-05-01,35.3742800364318,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-18.5,31.6074627180247,1,2015-06-01,29.8296080084131,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-17.5,28.204492006843,1,2015-07-01,25.1113839354927,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-16.5,30.6042726912614,1,2015-08-01,28.7984199661928,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-15.5,31.8821818217096,1,2015-09-01,22.6250027194637,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-14.5,31.7993390352843,1,2015-10-01,26.446774190597,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-13.5,26.7979330262567,1,2015-11-01,29.409635296131,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-12.5,25.328838287914,1,2015-12-01,36.9825195150172,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-11.5,27.624091727975,1,2016-01-01,29.0790988607818,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-10.5,27.7065604886347,1,2016-02-01,37.1723424638669,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-9.5,27.8180240742525,1,2016-03-01,22.3433178224253,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-8.5,29.0334298268469,1,2016-04-01,26.1503855654963,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-7.5,28.8560686789747,1,2016-05-01,33.3142060400996,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-6.5,29.0062543589661,1,2016-06-01,27.2283996493545,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-5.5,29.3518146485468,1,2016-07-01,26.2587065771965,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-4.5,28.3118516808767,1,2016-08-01,26.5059989558081,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-3.5,30.2147202452034,1,2016-09-01,20.9575411429575,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-2.5,31.063942492279,1,2016-10-01,25.7113776475917,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-1.5,39.1119947438561,1,2016-11-01,41.7236970137304,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-0.5,44.4027460261143,1,2016-12-01,56.0564272532175,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,0.5,28.4183353418183,1,2017-01-01,29.8733424746252,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,1.5,30.5292835378501,1,2017-02-01,39.9950655130823,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,2.5,29.9878380058121,1,2017-03-01,24.5131317539849,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,3.5,31.6071339851315,1,2017-04-01,28.7240897237809,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,4.5,29.9102367148614,1,2017-05-01,34.3683740759863,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,5.5,30.6787543497534,1,2017-06-01,28.9008996401418,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,6.5,33.9438221978027,1,2017-07-01,30.8507141264524,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,7.5,30.5572399221549,1,2017-08-01,28.7513871970863,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,8.5,31.7984713719287,1,2017-09-01,22.5412922696828,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,9.5,32.2514505540262,1,2017-10-01,26.8988857093389,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,10.5,26.0065195276385,1,2017-11-01,28.6182217975128,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,11.5,27.2337092946102,1,2017-12-01,38.8873905217134,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,12.5,29.7358524248059,1,2018-01-01,31.1908595576128,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,13.5,33.8492776535121,1,2018-02-01,43.3150596287443,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,14.5,33.0659660165416,1,2018-03-01,27.5912597647144,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,15.5,31.6145602437757,1,2018-04-01,28.7315159824251,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,16.5,34.1938066549065,1,2018-05-01,38.6519440160314,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,17.5,33.094336574309,1,2018-06-01,31.3164818646974,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,18.5,33.3972324248648,1,2018-07-01,30.3041243535145,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,19.5,35.9345502607679,1,2018-08-01,34.1286975356993,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,20.5,32.0230943932231,1,2018-09-01,22.7659152909772,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,21.5,31.3142890274793,1,2018-10-01,25.961724182792,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,22.5,35.0231270883213,1,2018-11-01,37.6348293581956,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+2,23.5,30.4848340544383,1,2018-12-01,42.1385152815415,tempo_reparticao,Teto de gastos   /   janeiro de 2017,
+1,-23.5,43.6063353657677,1,2022-01-01,41.5874931220098,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-22.5,45.1037711894549,1,2022-02-01,59.9740318172571,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-21.5,44.0065618173449,1,2022-03-01,35.170590413242,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-20.5,45.9276837539311,1,2022-04-01,39.1765983258049,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-19.5,54.3144108562368,1,2022-05-01,61.0959074414346,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-18.5,42.1638096603903,1,2022-06-01,40.0719118069369,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-17.5,49.1459210593166,1,2022-07-01,44.7329937016343,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-16.5,48.6481239808969,1,2022-08-01,49.0458026420263,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-15.5,44.694048178288,1,2022-09-01,38.082185124882,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-14.5,46.527370921351,1,2022-10-01,39.0502402208911,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-13.5,46.9562354808842,1,2022-11-01,51.3597045976004,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-12.5,42.1117921478268,1,2022-12-01,53.8586051979698,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-11.5,45.4188747671192,1,2023-01-01,43.4000325233613,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-10.5,44.6816871666781,1,2023-02-01,59.5519477944803,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-9.5,44.7535581632041,1,2023-03-01,35.9175867591012,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-8.5,45.8858658739966,1,2023-04-01,39.1347804458704,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-7.5,40.8148301520984,1,2023-05-01,47.5963267372962,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-6.5,42.0570732457818,1,2023-06-01,39.9651753923284,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-5.5,42.8031653760984,1,2023-07-01,38.3902380184161,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-4.5,41.2174187992888,1,2023-08-01,41.6150974604182,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-3.5,42.3923563451293,1,2023-09-01,35.7804932917233,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-2.5,44.7537297117601,1,2023-10-01,37.2765990113002,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-1.5,44.3767364717363,1,2023-11-01,48.7802055884525,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-0.5,43.8070496965323,1,2023-12-01,55.5538627466753,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,0.5,48.82539498676,1,2024-01-01,46.8065527430021,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,1.5,48.8814844747748,1,2024-02-01,63.751745102577,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,2.5,47.9515780001016,1,2024-03-01,39.1156065959987,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,3.5,47.400149509515,1,2024-04-01,40.6490640813888,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,4.5,43.583490668324,1,2024-05-01,50.3649872535218,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,5.5,49.2879484603101,1,2024-06-01,47.1960506068567,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,6.5,46.2797882904849,1,2024-07-01,41.8668609328026,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,7.5,50.3061443183509,1,2024-08-01,50.7038229794803,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,8.5,47.8555445753196,1,2024-09-01,41.2436815219136,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,9.5,47.799277545838,1,2024-10-01,40.3221468453781,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,10.5,46.724396663665,1,2024-11-01,51.1278657803812,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,11.5,48.7957620436483,1,2024-12-01,60.5425750937913,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,12.5,49.9474351735365,1,2025-01-01,47.9285929297786,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,13.5,49.0948367323825,1,2025-02-01,63.9650973601846,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,14.5,51.0138208527466,1,2025-03-01,42.1778494486437,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,15.5,48.4755589660611,1,2025-04-01,41.7244735379349,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,16.5,48.9402656969515,1,2025-05-01,55.7217622821493,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,17.5,54.1079052772352,1,2025-06-01,52.0160074237818,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,18.5,49.351601187924,1,2025-07-01,44.9386738302417,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,19.5,47.3725280853941,1,2025-08-01,47.7702067465235,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,20.5,52.5660053553008,1,2025-09-01,45.9541423018948,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,21.5,48.3913155451951,1,2025-10-01,40.9141848447352,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,22.5,49.3780643779657,1,2025-11-01,53.7815334946819,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+2,23.5,52.6845683763505,1,2025-12-01,64.4313814264935,tempo_reparticao,Arcabouço fiscal   /   janeiro de 2024,
+1,-7490.63157894737,-6.15175438596491,19,,,lrf_deficit_pc_2012,Antes   /   2002–2004,7
+2,6455.66666666667,6.23925925925926,9,,,lrf_deficit_pc_2012,Antes   /   2002–2004,6
+1,-9466.89473684211,-4.39491228070175,19,,,lrf_deficit_pc_2012,Antes   /   2002–2004,9
+1,-432.333333333333,-18.91,6,,,lrf_deficit_pc_2012,Antes   /   2002–2004,0
+1,-5582.46666666667,-17.7051111111111,15,,,lrf_deficit_pc_2012,Antes   /   2002–2004,5
+2,2384.0625,-17.1741666666667,16,,,lrf_deficit_pc_2012,Antes   /   2002–2004,2
+1,-2456,-4.56179487179487,13,,,lrf_deficit_pc_2012,Antes   /   2002–2004,2
+1,-3578.71428571429,-12.4219047619048,14,,,lrf_deficit_pc_2012,Antes   /   2002–2004,3
+2,9417.44444444445,23.1018518518519,9,,,lrf_deficit_pc_2012,Antes   /   2002–2004,9
+1,-1325.7,3.17733333333333,10,,,lrf_deficit_pc_2012,Antes   /   2002–2004,1
+1,-4531.30769230769,-70.8817948717949,13,,,lrf_deficit_pc_2012,Antes   /   2002–2004,4
+2,572.7,-12.0856666666667,10,,,lrf_deficit_pc_2012,Antes   /   2002–2004,0
+2,5493.5,-38.96,2,,,lrf_deficit_pc_2012,Antes   /   2002–2004,5
+1,-8461.78260869565,-9.78333333333333,23,,,lrf_deficit_pc_2012,Antes   /   2002–2004,8
+1,-6604.7,-11.4056666666667,10,,,lrf_deficit_pc_2012,Antes   /   2002–2004,6
+2,1522.33333333333,-8.82148148148148,9,,,lrf_deficit_pc_2012,Antes   /   2002–2004,1
+2,7477.66666666667,0.775555555555557,6,,,lrf_deficit_pc_2012,Antes   /   2002–2004,7
+2,3600.14285714286,-4.48476190476191,7,,,lrf_deficit_pc_2012,Antes   /   2002–2004,3
+2,8483.125,-145.675,8,,,lrf_deficit_pc_2012,Antes   /   2002–2004,8
+2,4484.6,-7.89533333333333,10,,,lrf_deficit_pc_2012,Antes   /   2002–2004,4
+1,-7490.63157894737,-25.1201754385965,19,,,lrf_deficit_pc_2012,Depois   /   2006–2008,7
+2,6455.66666666667,-37.2603703703704,9,,,lrf_deficit_pc_2012,Depois   /   2006–2008,6
+1,-9466.89473684211,-26.3185964912281,19,,,lrf_deficit_pc_2012,Depois   /   2006–2008,9
+1,-432.333333333333,-45.3366666666667,6,,,lrf_deficit_pc_2012,Depois   /   2006–2008,0
+1,-5582.46666666667,-34.2984444444444,15,,,lrf_deficit_pc_2012,Depois   /   2006–2008,5
+2,2384.0625,-40.0104166666667,16,,,lrf_deficit_pc_2012,Depois   /   2006–2008,2
+1,-2456,-11.5753846153846,13,,,lrf_deficit_pc_2012,Depois   /   2006–2008,2
+1,-3578.71428571429,-31.4769047619048,14,,,lrf_deficit_pc_2012,Depois   /   2006–2008,3
+2,9417.44444444445,2.43,9,,,lrf_deficit_pc_2012,Depois   /   2006–2008,9
+1,-1325.7,0.182333333333333,10,,,lrf_deficit_pc_2012,Depois   /   2006–2008,1
+1,-4531.30769230769,-11.668717948718,13,,,lrf_deficit_pc_2012,Depois   /   2006–2008,4
+2,572.7,-16.1966666666667,10,,,lrf_deficit_pc_2012,Depois   /   2006–2008,0
+2,5493.5,-56.9616666666667,2,,,lrf_deficit_pc_2012,Depois   /   2006–2008,5
+1,-8461.78260869565,-25.3472463768116,23,,,lrf_deficit_pc_2012,Depois   /   2006–2008,8
+1,-6604.7,-12.1036666666667,10,,,lrf_deficit_pc_2012,Depois   /   2006–2008,6
+2,1522.33333333333,-34.9225925925926,9,,,lrf_deficit_pc_2012,Depois   /   2006–2008,1
+2,7477.66666666667,-20.5861111111111,6,,,lrf_deficit_pc_2012,Depois   /   2006–2008,7
+2,3600.14285714286,-14.1047619047619,7,,,lrf_deficit_pc_2012,Depois   /   2006–2008,3
+2,8483.125,-188.65625,8,,,lrf_deficit_pc_2012,Depois   /   2006–2008,8
+2,4484.6,-41.4333333333333,10,,,lrf_deficit_pc_2012,Depois   /   2006–2008,4
+1,-7490.63157894737,-18.9684210526316,19,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,7
+2,6455.66666666667,-43.4996296296296,9,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,6
+1,-9466.89473684211,-21.9236842105263,19,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,9
+1,-432.333333333333,-26.4266666666667,6,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,0
+1,-5582.46666666667,-16.5933333333333,15,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,5
+2,2384.0625,-22.83625,16,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,2
+1,-2456,-7.01358974358974,13,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,2
+1,-3578.71428571429,-19.055,14,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,3
+2,9417.44444444445,-20.6718518518519,9,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,9
+1,-1325.7,-2.995,10,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,1
+1,-4531.30769230769,59.2130769230769,13,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,4
+2,572.7,-4.111,10,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,0
+2,5493.5,-18.0016666666667,2,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,5
+1,-8461.78260869565,-15.5639130434783,23,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,8
+1,-6604.7,-0.697999999999998,10,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,6
+2,1522.33333333333,-26.1011111111111,9,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,1
+2,7477.66666666667,-21.3616666666667,6,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,7
+2,3600.14285714286,-9.62,7,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,3
+2,8483.125,-42.98125,8,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,8
+2,4484.6,-33.538,10,,,lrf_deficit_pc_2012,Variação   /   depois menos antes,4
+1,-7490.63157894737,67.3929852598736,19,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,7
+2,6455.66666666667,64.3624179264044,9,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,6
+1,-9466.89473684211,103.592767019964,19,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,9
+1,-432.333333333333,98.7763478650241,6,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,0
+1,-5582.46666666667,80.873112520855,15,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,5
+2,2384.0625,100.450929933631,16,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,2
+1,-2456,106.639707765371,13,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,2
+1,-3578.71428571429,101.124619696608,14,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,3
+2,9417.44444444445,99.9597907044075,9,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,9
+1,-1325.7,90.7304816440573,10,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,1
+1,-4531.30769230769,143.66510415716,13,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,4
+2,572.7,55.8622551372151,10,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,0
+2,5493.5,38.3543971717179,2,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,5
+1,-8461.78260869565,60.6745816009071,23,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,8
+1,-6604.7,157.881716673801,10,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,6
+2,1522.33333333333,95.4601361633208,9,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,1
+2,7477.66666666667,92.1897121875114,6,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,7
+2,3600.14285714286,92.778632272161,7,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,3
+2,8483.125,202.112881197402,8,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,8
+2,4484.6,171.991349070336,10,,,lrf_tributaria_pc_2012,Antes   /   2002–2004,4
+1,-7490.63157894737,90.4864359206842,19,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,7
+2,6455.66666666667,96.1259973479642,9,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,6
+1,-9466.89473684211,144.509821355578,19,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,9
+1,-432.333333333333,142.430630170051,6,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,0
+1,-5582.46666666667,127.766384304861,15,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,5
+2,2384.0625,129.995911333885,16,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,2
+1,-2456,129.892687813532,13,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,2
+1,-3578.71428571429,111.880039436339,14,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,3
+2,9417.44444444445,148.796618811614,9,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,9
+1,-1325.7,115.355601829343,10,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,1
+1,-4531.30769230769,175.530611736943,13,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,4
+2,572.7,76.910701026098,10,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,0
+2,5493.5,79.4042460659595,2,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,5
+1,-8461.78260869565,93.2049212738774,23,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,8
+1,-6604.7,191.15403976516,10,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,6
+2,1522.33333333333,135.57287703302,9,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,1
+2,7477.66666666667,123.429528038369,6,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,7
+2,3600.14285714286,120.124480876941,7,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,3
+2,8483.125,275.493501576714,8,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,8
+2,4484.6,213.162565398522,10,,,lrf_tributaria_pc_2012,Depois   /   2006–2008,4
+1,-7490.63157894737,23.0934506608107,19,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,7
+2,6455.66666666667,31.7635794215597,9,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,6
+1,-9466.89473684211,40.9170543356141,19,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,9
+1,-432.333333333333,43.6542823050273,6,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,0
+1,-5582.46666666667,46.8932717840059,15,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,5
+2,2384.0625,29.5449814002534,16,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,2
+1,-2456,23.252980048161,13,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,2
+1,-3578.71428571429,10.7554197397306,14,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,3
+2,9417.44444444445,48.8368281072065,9,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,9
+1,-1325.7,24.6251201852853,10,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,1
+1,-4531.30769230769,31.8655075797832,13,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,4
+2,572.7,21.0484458888829,10,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,0
+2,5493.5,41.0498488942415,2,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,5
+1,-8461.78260869565,32.5303396729702,23,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,8
+1,-6604.7,33.2723230913589,10,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,6
+2,1522.33333333333,40.1127408696988,9,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,1
+2,7477.66666666667,31.2398158508576,6,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,7
+2,3600.14285714286,27.3458486047795,7,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,3
+2,8483.125,73.3806203793121,8,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,8
+2,4484.6,41.1712163281868,10,,,lrf_tributaria_pc_2012,Variação   /   depois menos antes,4
+1,-7490.63157894737,116.025466002383,19,,,lrf_investimento_pc_2012,Antes   /   2002–2004,7
+2,6455.66666666667,89.7070258210039,9,,,lrf_investimento_pc_2012,Antes   /   2002–2004,6
+1,-9466.89473684211,109.076925014576,19,,,lrf_investimento_pc_2012,Antes   /   2002–2004,9
+1,-432.333333333333,96.4573528352784,6,,,lrf_investimento_pc_2012,Antes   /   2002–2004,0
+1,-5582.46666666667,159.417738370127,15,,,lrf_investimento_pc_2012,Antes   /   2002–2004,5
+2,2384.0625,131.862833639556,16,,,lrf_investimento_pc_2012,Antes   /   2002–2004,2
+1,-2456,94.192855959369,13,,,lrf_investimento_pc_2012,Antes   /   2002–2004,2
+1,-3578.71428571429,112.442873541221,14,,,lrf_investimento_pc_2012,Antes   /   2002–2004,3
+2,9417.44444444445,114.431837631887,9,,,lrf_investimento_pc_2012,Antes   /   2002–2004,9
+1,-1325.7,86.0275459145179,10,,,lrf_investimento_pc_2012,Antes   /   2002–2004,1
+1,-4531.30769230769,505.849237459401,13,,,lrf_investimento_pc_2012,Antes   /   2002–2004,4
+2,572.7,66.9018614005416,10,,,lrf_investimento_pc_2012,Antes   /   2002–2004,0
+2,5493.5,67.4681644825187,2,,,lrf_investimento_pc_2012,Antes   /   2002–2004,5
+1,-8461.78260869565,83.3860557039178,23,,,lrf_investimento_pc_2012,Antes   /   2002–2004,8
+1,-6604.7,147.606041712594,10,,,lrf_investimento_pc_2012,Antes   /   2002–2004,6
+2,1522.33333333333,107.554215380424,9,,,lrf_investimento_pc_2012,Antes   /   2002–2004,1
+2,7477.66666666667,109.136356245304,6,,,lrf_investimento_pc_2012,Antes   /   2002–2004,7
+2,3600.14285714286,105.551615945742,7,,,lrf_investimento_pc_2012,Antes   /   2002–2004,3
+2,8483.125,432.503693513821,8,,,lrf_investimento_pc_2012,Antes   /   2002–2004,8
+2,4484.6,106.910533654171,10,,,lrf_investimento_pc_2012,Antes   /   2002–2004,4
+1,-7490.63157894737,123.41778861738,19,,,lrf_investimento_pc_2012,Depois   /   2006–2008,7
+2,6455.66666666667,97.66116652062,9,,,lrf_investimento_pc_2012,Depois   /   2006–2008,6
+1,-9466.89473684211,142.61702242364,19,,,lrf_investimento_pc_2012,Depois   /   2006–2008,9
+1,-432.333333333333,192.333620753695,6,,,lrf_investimento_pc_2012,Depois   /   2006–2008,0
+1,-5582.46666666667,187.360027307345,15,,,lrf_investimento_pc_2012,Depois   /   2006–2008,5
+2,2384.0625,143.317112072723,16,,,lrf_investimento_pc_2012,Depois   /   2006–2008,2
+1,-2456,105.427285408251,13,,,lrf_investimento_pc_2012,Depois   /   2006–2008,2
+1,-3578.71428571429,126.6956002066,14,,,lrf_investimento_pc_2012,Depois   /   2006–2008,3
+2,9417.44444444445,146.29754792565,9,,,lrf_investimento_pc_2012,Depois   /   2006–2008,9
+1,-1325.7,114.153362030177,10,,,lrf_investimento_pc_2012,Depois   /   2006–2008,1
+1,-4531.30769230769,363.402443218661,13,,,lrf_investimento_pc_2012,Depois   /   2006–2008,4
+2,572.7,118.316626335023,10,,,lrf_investimento_pc_2012,Depois   /   2006–2008,0
+2,5493.5,169.356079814711,2,,,lrf_investimento_pc_2012,Depois   /   2006–2008,5
+1,-8461.78260869565,120.434888253981,23,,,lrf_investimento_pc_2012,Depois   /   2006–2008,8
+1,-6604.7,159.005266498218,10,,,lrf_investimento_pc_2012,Depois   /   2006–2008,6
+2,1522.33333333333,211.583105400084,9,,,lrf_investimento_pc_2012,Depois   /   2006–2008,1
+2,7477.66666666667,186.709182126944,6,,,lrf_investimento_pc_2012,Depois   /   2006–2008,7
+2,3600.14285714286,134.254974520593,7,,,lrf_investimento_pc_2012,Depois   /   2006–2008,3
+2,8483.125,377.620802314838,8,,,lrf_investimento_pc_2012,Depois   /   2006–2008,8
+2,4484.6,147.738779510867,10,,,lrf_investimento_pc_2012,Depois   /   2006–2008,4
+1,-7490.63157894737,7.39232261499718,19,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,7
+2,6455.66666666667,7.95414069961609,9,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,6
+1,-9466.89473684211,33.5400974090641,19,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,9
+1,-432.333333333333,95.876267918417,6,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,0
+1,-5582.46666666667,27.9422889372178,15,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,5
+2,2384.0625,11.4542784331666,16,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,2
+1,-2456,11.2344294488816,13,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,2
+1,-3578.71428571429,14.2527266653783,14,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,3
+2,9417.44444444445,31.8657102937629,9,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,9
+1,-1325.7,28.1258161156589,10,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,1
+1,-4531.30769230769,-142.44679424074,13,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,4
+2,572.7,51.4147649344815,10,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,0
+2,5493.5,101.887915332192,2,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,5
+1,-8461.78260869565,37.048832550063,23,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,8
+1,-6604.7,11.3992247856239,10,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,6
+2,1522.33333333333,104.02889001966,9,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,1
+2,7477.66666666667,77.5728258816401,6,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,7
+2,3600.14285714286,28.703358574851,7,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,3
+2,8483.125,-54.8828911989832,8,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,8
+2,4484.6,40.8282458566952,10,,,lrf_investimento_pc_2012,Variação   /   depois menos antes,4
+1,-8493.16666666667,-34.0166666666667,18,,,lc131_deficit_pc_2012,Antes   /   2008–2010,8
+2,2421.78947368421,2.58017543859649,19,,,lc131_deficit_pc_2012,Antes   /   2008–2010,2
+2,416.8,-53.9566666666667,5,,,lc131_deficit_pc_2012,Antes   /   2008–2010,0
+1,-5528.53333333333,-47.8526666666667,15,,,lc131_deficit_pc_2012,Antes   /   2008–2010,5
+1,-9517.19047619048,-20.9788888888889,21,,,lc131_deficit_pc_2012,Antes   /   2008–2010,9
+1,-2565.53846153846,-18.8141025641026,13,,,lc131_deficit_pc_2012,Antes   /   2008–2010,2
+2,3548.66666666667,-45.5047222222222,12,,,lc131_deficit_pc_2012,Antes   /   2008–2010,3
+2,1412.52941176471,-29.8527450980392,17,,,lc131_deficit_pc_2012,Antes   /   2008–2010,1
+1,-4432.70588235294,-20.3711764705882,17,,,lc131_deficit_pc_2012,Antes   /   2008–2010,4
+1,-3521.66666666667,-23.334,15,,,lc131_deficit_pc_2012,Antes   /   2008–2010,3
+2,9484.14285714286,-51.8285714285714,7,,,lc131_deficit_pc_2012,Antes   /   2008–2010,9
+2,6387,-34.0458333333333,8,,,lc131_deficit_pc_2012,Antes   /   2008–2010,6
+1,-6549.66666666667,-49.1459259259259,9,,,lc131_deficit_pc_2012,Antes   /   2008–2010,6
+1,-734.428571428571,-38.522380952381,7,,,lc131_deficit_pc_2012,Antes   /   2008–2010,0
+2,4589,-76.3008333333333,8,,,lc131_deficit_pc_2012,Antes   /   2008–2010,4
+2,7745.42857142857,-0.952857142857146,7,,,lc131_deficit_pc_2012,Antes   /   2008–2010,7
+1,-7468.05555555556,-31.7094444444445,18,,,lc131_deficit_pc_2012,Antes   /   2008–2010,7
+2,5473.875,-42.7333333333333,8,,,lc131_deficit_pc_2012,Antes   /   2008–2010,5
+1,-1547.90909090909,-76.1221212121212,11,,,lc131_deficit_pc_2012,Antes   /   2008–2010,1
+2,8594.55555555556,-38.2781481481482,9,,,lc131_deficit_pc_2012,Antes   /   2008–2010,8
+1,-8493.16666666667,-18.665,18,,,lc131_deficit_pc_2012,Depois   /   2012,8
+2,2421.78947368421,-50.5642105263158,19,,,lc131_deficit_pc_2012,Depois   /   2012,2
+2,416.8,-43.654,5,,,lc131_deficit_pc_2012,Depois   /   2012,0
+1,-5528.53333333333,67.04,15,,,lc131_deficit_pc_2012,Depois   /   2012,5
+1,-9517.19047619048,8.9347619047619,21,,,lc131_deficit_pc_2012,Depois   /   2012,9
+1,-2565.53846153846,-91.9207692307692,13,,,lc131_deficit_pc_2012,Depois   /   2012,2
+2,3548.66666666667,-12.9925,12,,,lc131_deficit_pc_2012,Depois   /   2012,3
+2,1412.52941176471,-13.2770588235294,17,,,lc131_deficit_pc_2012,Depois   /   2012,1
+1,-4432.70588235294,-14.6052941176471,17,,,lc131_deficit_pc_2012,Depois   /   2012,4
+1,-3521.66666666667,-115.79,15,,,lc131_deficit_pc_2012,Depois   /   2012,3
+2,9484.14285714286,-37.2957142857143,7,,,lc131_deficit_pc_2012,Depois   /   2012,9
+2,6387,-52.25,8,,,lc131_deficit_pc_2012,Depois   /   2012,6
+1,-6549.66666666667,-25.51,9,,,lc131_deficit_pc_2012,Depois   /   2012,6
+1,-734.428571428571,-134.081428571429,7,,,lc131_deficit_pc_2012,Depois   /   2012,0
+2,4589,-83.51625,8,,,lc131_deficit_pc_2012,Depois   /   2012,4
+2,7745.42857142857,27.7942857142857,7,,,lc131_deficit_pc_2012,Depois   /   2012,7
+1,-7468.05555555556,-0.351111111111111,18,,,lc131_deficit_pc_2012,Depois   /   2012,7
+2,5473.875,-23.84625,8,,,lc131_deficit_pc_2012,Depois   /   2012,5
+1,-1547.90909090909,-41.3109090909091,11,,,lc131_deficit_pc_2012,Depois   /   2012,1
+2,8594.55555555556,54.8244444444445,9,,,lc131_deficit_pc_2012,Depois   /   2012,8
+1,-8493.16666666667,15.3516666666667,18,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,8
+2,2421.78947368421,-53.1443859649123,19,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,2
+2,416.8,10.3026666666667,5,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,0
+1,-5528.53333333333,114.892666666667,15,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,5
+1,-9517.19047619048,29.9136507936508,21,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,9
+1,-2565.53846153846,-73.1066666666667,13,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,2
+2,3548.66666666667,32.5122222222222,12,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,3
+2,1412.52941176471,16.5756862745098,17,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,1
+1,-4432.70588235294,5.76588235294118,17,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,4
+1,-3521.66666666667,-92.456,15,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,3
+2,9484.14285714286,14.5328571428571,7,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,9
+2,6387,-18.2041666666667,8,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,6
+1,-6549.66666666667,23.6359259259259,9,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,6
+1,-734.428571428571,-95.5590476190476,7,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,0
+2,4589,-7.21541666666667,8,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,4
+2,7745.42857142857,28.7471428571429,7,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,7
+1,-7468.05555555556,31.3583333333333,18,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,7
+2,5473.875,18.8870833333333,8,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,5
+1,-1547.90909090909,34.8112121212121,11,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,1
+2,8594.55555555556,93.1025925925926,9,,,lc131_deficit_pc_2012,Variação   /   depois menos antes,8
+1,-8493.16666666667,186.930799552769,18,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,8
+2,2421.78947368421,120.822769422638,19,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,2
+2,416.8,156.492375457789,5,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,0
+1,-5528.53333333333,163.872094212534,15,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,5
+1,-9517.19047619048,175.899190719341,21,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,9
+1,-2565.53846153846,395.502765890857,13,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,2
+2,3548.66666666667,120.018127418764,12,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,3
+2,1412.52941176471,122.598038637517,17,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,1
+1,-4432.70588235294,183.583763181251,17,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,4
+1,-3521.66666666667,213.292437418171,15,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,3
+2,9484.14285714286,242.890094720619,7,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,9
+2,6387,106.50948628225,8,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,6
+1,-6549.66666666667,235.549108626091,9,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,6
+1,-734.428571428571,118.338301917969,7,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,0
+2,4589,198.050803347884,8,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,4
+2,7745.42857142857,166.356881510034,7,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,7
+1,-7468.05555555556,223.220186826296,18,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,7
+2,5473.875,145.901948807883,8,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,5
+1,-1547.90909090909,241.003771638037,11,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,1
+2,8594.55555555556,148.385067777075,9,,,lc131_tributaria_pc_2012,Antes   /   2008–2010,8
+1,-8493.16666666667,241.765742674861,18,,,lc131_tributaria_pc_2012,Depois   /   2012,8
+2,2421.78947368421,161.228276630977,19,,,lc131_tributaria_pc_2012,Depois   /   2012,2
+2,416.8,192.703126210358,5,,,lc131_tributaria_pc_2012,Depois   /   2012,0
+1,-5528.53333333333,200.315280631024,15,,,lc131_tributaria_pc_2012,Depois   /   2012,5
+1,-9517.19047619048,210.823747937597,21,,,lc131_tributaria_pc_2012,Depois   /   2012,9
+1,-2565.53846153846,346.735442974621,13,,,lc131_tributaria_pc_2012,Depois   /   2012,2
+2,3548.66666666667,155.899101679722,12,,,lc131_tributaria_pc_2012,Depois   /   2012,3
+2,1412.52941176471,162.951105844049,17,,,lc131_tributaria_pc_2012,Depois   /   2012,1
+1,-4432.70588235294,225.948935809204,17,,,lc131_tributaria_pc_2012,Depois   /   2012,4
+1,-3521.66666666667,282.732202791215,15,,,lc131_tributaria_pc_2012,Depois   /   2012,3
+2,9484.14285714286,248.362071108666,7,,,lc131_tributaria_pc_2012,Depois   /   2012,9
+2,6387,162.575262938779,8,,,lc131_tributaria_pc_2012,Depois   /   2012,6
+1,-6549.66666666667,297.395639493949,9,,,lc131_tributaria_pc_2012,Depois   /   2012,6
+1,-734.428571428571,172.445384688115,7,,,lc131_tributaria_pc_2012,Depois   /   2012,0
+2,4589,232.158471476686,8,,,lc131_tributaria_pc_2012,Depois   /   2012,4
+2,7745.42857142857,215.417783879828,7,,,lc131_tributaria_pc_2012,Depois   /   2012,7
+1,-7468.05555555556,234.832881571525,18,,,lc131_tributaria_pc_2012,Depois   /   2012,7
+2,5473.875,186.249071870419,8,,,lc131_tributaria_pc_2012,Depois   /   2012,5
+1,-1547.90909090909,312.246413004209,11,,,lc131_tributaria_pc_2012,Depois   /   2012,1
+2,8594.55555555556,199.115417805013,9,,,lc131_tributaria_pc_2012,Depois   /   2012,8
+1,-8493.16666666667,54.8349431220925,18,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,8
+2,2421.78947368421,40.4055072083383,19,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,2
+2,416.8,36.2107507525696,5,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,0
+1,-5528.53333333333,36.4431864184897,15,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,5
+1,-9517.19047619048,34.9245572182565,21,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,9
+1,-2565.53846153846,-48.7673229162355,13,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,2
+2,3548.66666666667,35.8809742609585,12,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,3
+2,1412.52941176471,40.3530672065326,17,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,1
+1,-4432.70588235294,42.3651726279529,17,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,4
+1,-3521.66666666667,69.4397653730443,15,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,3
+2,9484.14285714286,5.47197638804635,7,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,9
+2,6387,56.0657766565285,8,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,6
+1,-6549.66666666667,61.8465308678583,9,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,6
+1,-734.428571428571,54.1070827701459,7,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,0
+2,4589,34.1076681288018,8,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,4
+2,7745.42857142857,49.0609023697943,7,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,7
+1,-7468.05555555556,11.6126947452287,18,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,7
+2,5473.875,40.3471230625359,8,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,5
+1,-1547.90909090909,71.2426413661716,11,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,1
+2,8594.55555555556,50.7303500279378,9,,,lc131_tributaria_pc_2012,Variação   /   depois menos antes,8
+1,-8493.16666666667,158.734962337634,18,,,lc131_investimento_pc_2012,Antes   /   2008–2010,8
+2,2421.78947368421,144.632674372671,19,,,lc131_investimento_pc_2012,Antes   /   2008–2010,2
+2,416.8,126.806702170784,5,,,lc131_investimento_pc_2012,Antes   /   2008–2010,0
+1,-5528.53333333333,183.095687918526,15,,,lc131_investimento_pc_2012,Antes   /   2008–2010,5
+1,-9517.19047619048,178.086184313258,21,,,lc131_investimento_pc_2012,Antes   /   2008–2010,9
+1,-2565.53846153846,225.265033635591,13,,,lc131_investimento_pc_2012,Antes   /   2008–2010,2
+2,3548.66666666667,118.679881603775,12,,,lc131_investimento_pc_2012,Antes   /   2008–2010,3
+2,1412.52941176471,110.246391950233,17,,,lc131_investimento_pc_2012,Antes   /   2008–2010,1
+1,-4432.70588235294,199.414778140044,17,,,lc131_investimento_pc_2012,Antes   /   2008–2010,4
+1,-3521.66666666667,181.359630296938,15,,,lc131_investimento_pc_2012,Antes   /   2008–2010,3
+2,9484.14285714286,142.993398489155,7,,,lc131_investimento_pc_2012,Antes   /   2008–2010,9
+2,6387,158.908463079419,8,,,lc131_investimento_pc_2012,Antes   /   2008–2010,6
+1,-6549.66666666667,172.845348593165,9,,,lc131_investimento_pc_2012,Antes   /   2008–2010,6
+1,-734.428571428571,134.015327212819,7,,,lc131_investimento_pc_2012,Antes   /   2008–2010,0
+2,4589,252.121163745439,8,,,lc131_investimento_pc_2012,Antes   /   2008–2010,4
+2,7745.42857142857,168.442387662734,7,,,lc131_investimento_pc_2012,Antes   /   2008–2010,7
+1,-7468.05555555556,134.763782401603,18,,,lc131_investimento_pc_2012,Antes   /   2008–2010,7
+2,5473.875,150.270173276468,8,,,lc131_investimento_pc_2012,Antes   /   2008–2010,5
+1,-1547.90909090909,220.579412540211,11,,,lc131_investimento_pc_2012,Antes   /   2008–2010,1
+2,8594.55555555556,142.183425705928,9,,,lc131_investimento_pc_2012,Antes   /   2008–2010,8
+1,-8493.16666666667,197.426769653447,18,,,lc131_investimento_pc_2012,Depois   /   2012,8
+2,2421.78947368421,202.205070320697,19,,,lc131_investimento_pc_2012,Depois   /   2012,2
+2,416.8,197.275794781491,5,,,lc131_investimento_pc_2012,Depois   /   2012,0
+1,-5528.53333333333,200.113505640927,15,,,lc131_investimento_pc_2012,Depois   /   2012,5
+1,-9517.19047619048,199.966944041421,21,,,lc131_investimento_pc_2012,Depois   /   2012,9
+1,-2565.53846153846,210.062246840083,13,,,lc131_investimento_pc_2012,Depois   /   2012,2
+2,3548.66666666667,153.555892668567,12,,,lc131_investimento_pc_2012,Depois   /   2012,3
+2,1412.52941176471,200.409060411275,17,,,lc131_investimento_pc_2012,Depois   /   2012,1
+1,-4432.70588235294,250.21375061736,17,,,lc131_investimento_pc_2012,Depois   /   2012,4
+1,-3521.66666666667,251.890317111954,15,,,lc131_investimento_pc_2012,Depois   /   2012,3
+2,9484.14285714286,228.757225447538,7,,,lc131_investimento_pc_2012,Depois   /   2012,9
+2,6387,208.84251465292,8,,,lc131_investimento_pc_2012,Depois   /   2012,6
+1,-6549.66666666667,242.657547455607,9,,,lc131_investimento_pc_2012,Depois   /   2012,6
+1,-734.428571428571,143.443549985373,7,,,lc131_investimento_pc_2012,Depois   /   2012,0
+2,4589,286.289238362386,8,,,lc131_investimento_pc_2012,Depois   /   2012,4
+2,7745.42857142857,201.963927469618,7,,,lc131_investimento_pc_2012,Depois   /   2012,7
+1,-7468.05555555556,161.582270806883,18,,,lc131_investimento_pc_2012,Depois   /   2012,7
+2,5473.875,235.994397309791,8,,,lc131_investimento_pc_2012,Depois   /   2012,5
+1,-1547.90909090909,299.036833600609,11,,,lc131_investimento_pc_2012,Depois   /   2012,1
+2,8594.55555555556,238.518277027465,9,,,lc131_investimento_pc_2012,Depois   /   2012,8
+1,-8493.16666666667,38.6918073158132,18,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,8
+2,2421.78947368421,57.5723959480257,19,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,2
+2,416.8,70.4690926107066,5,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,0
+1,-5528.53333333333,17.0178177224008,15,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,5
+1,-9517.19047619048,21.8807597281624,21,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,9
+1,-2565.53846153846,-15.2027867955074,13,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,2
+2,3548.66666666667,34.8760110647926,12,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,3
+2,1412.52941176471,90.1626684610427,17,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,1
+1,-4432.70588235294,50.798972477317,17,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,4
+1,-3521.66666666667,70.5306868150163,15,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,3
+2,9484.14285714286,85.7638269583824,7,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,9
+2,6387,49.9340515735004,8,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,6
+1,-6549.66666666667,69.8121988624423,9,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,6
+1,-734.428571428571,9.42822277255441,7,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,0
+2,4589,34.168074616947,8,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,4
+2,7745.42857142857,33.5215398068838,7,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,7
+1,-7468.05555555556,26.8184884052797,18,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,7
+2,5473.875,85.7242240333236,8,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,5
+1,-1547.90909090909,78.4574210603983,11,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,1
+2,8594.55555555556,96.3348513215365,9,,,lc131_investimento_pc_2012,Variação   /   depois menos antes,8
+1,-2522.4,0.7,15,,,cauc_algum_convenio,Antes   /   2014–2017,2
+2,5553.22222222222,0.638888888888889,9,,,cauc_algum_convenio,Antes   /   2014–2017,5
+2,7399.9375,0.796875,16,,,cauc_algum_convenio,Antes   /   2014–2017,7
+1,-6474.5,0.821428571428571,14,,,cauc_algum_convenio,Antes   /   2014–2017,6
+1,-9538.63157894737,0.881578947368421,19,,,cauc_algum_convenio,Antes   /   2014–2017,9
+1,-8457.45161290323,0.717741935483871,31,,,cauc_algum_convenio,Antes   /   2014–2017,8
+2,3420.77777777778,0.833333333333333,9,,,cauc_algum_convenio,Antes   /   2014–2017,3
+1,-5551.8125,0.703125,16,,,cauc_algum_convenio,Antes   /   2014–2017,5
+2,4460.6,0.816666666666667,15,,,cauc_algum_convenio,Antes   /   2014–2017,4
+1,-3564.6875,0.734375,16,,,cauc_algum_convenio,Antes   /   2014–2017,3
+2,2473.8125,0.8125,16,,,cauc_algum_convenio,Antes   /   2014–2017,2
+2,8591.78571428572,0.75,14,,,cauc_algum_convenio,Antes   /   2014–2017,8
+2,1666,0.777777777777778,9,,,cauc_algum_convenio,Antes   /   2014–2017,1
+2,6401.53846153846,0.769230769230769,13,,,cauc_algum_convenio,Antes   /   2014–2017,6
+2,549.6875,0.75,16,,,cauc_algum_convenio,Antes   /   2014–2017,0
+1,-469.333333333333,0.791666666666667,6,,,cauc_algum_convenio,Antes   /   2014–2017,0
+2,9598.6,0.9,5,,,cauc_algum_convenio,Antes   /   2014–2017,9
+1,-1524.3125,0.84375,16,,,cauc_algum_convenio,Antes   /   2014–2017,1
+1,-7474.9,0.6875,20,,,cauc_algum_convenio,Antes   /   2014–2017,7
+1,-4492.55555555556,0.791666666666667,18,,,cauc_algum_convenio,Antes   /   2014–2017,4
+1,-2522.4,0.866666666666667,15,,,cauc_algum_convenio,Depois   /   2018–2019,2
+2,5553.22222222222,0.944444444444444,9,,,cauc_algum_convenio,Depois   /   2018–2019,5
+2,7399.9375,0.9375,16,,,cauc_algum_convenio,Depois   /   2018–2019,7
+1,-6474.5,0.964285714285714,14,,,cauc_algum_convenio,Depois   /   2018–2019,6
+1,-9538.63157894737,0.894736842105263,19,,,cauc_algum_convenio,Depois   /   2018–2019,9
+1,-8457.45161290323,0.854838709677419,31,,,cauc_algum_convenio,Depois   /   2018–2019,8
+2,3420.77777777778,0.833333333333333,9,,,cauc_algum_convenio,Depois   /   2018–2019,3
+1,-5551.8125,0.90625,16,,,cauc_algum_convenio,Depois   /   2018–2019,5
+2,4460.6,0.933333333333333,15,,,cauc_algum_convenio,Depois   /   2018–2019,4
+1,-3564.6875,0.8125,16,,,cauc_algum_convenio,Depois   /   2018–2019,3
+2,2473.8125,0.90625,16,,,cauc_algum_convenio,Depois   /   2018–2019,2
+2,8591.78571428572,0.857142857142857,14,,,cauc_algum_convenio,Depois   /   2018–2019,8
+2,1666,0.888888888888889,9,,,cauc_algum_convenio,Depois   /   2018–2019,1
+2,6401.53846153846,0.846153846153846,13,,,cauc_algum_convenio,Depois   /   2018–2019,6
+2,549.6875,0.90625,16,,,cauc_algum_convenio,Depois   /   2018–2019,0
+1,-469.333333333333,0.916666666666667,6,,,cauc_algum_convenio,Depois   /   2018–2019,0
+2,9598.6,0.7,5,,,cauc_algum_convenio,Depois   /   2018–2019,9
+1,-1524.3125,0.90625,16,,,cauc_algum_convenio,Depois   /   2018–2019,1
+1,-7474.9,0.75,20,,,cauc_algum_convenio,Depois   /   2018–2019,7
+1,-4492.55555555556,0.888888888888889,18,,,cauc_algum_convenio,Depois   /   2018–2019,4
+1,-2522.4,0.166666666666667,15,,,cauc_algum_convenio,Variação   /   depois menos antes,2
+2,5553.22222222222,0.305555555555556,9,,,cauc_algum_convenio,Variação   /   depois menos antes,5
+2,7399.9375,0.140625,16,,,cauc_algum_convenio,Variação   /   depois menos antes,7
+1,-6474.5,0.142857142857143,14,,,cauc_algum_convenio,Variação   /   depois menos antes,6
+1,-9538.63157894737,0.0131578947368421,19,,,cauc_algum_convenio,Variação   /   depois menos antes,9
+1,-8457.45161290323,0.137096774193548,31,,,cauc_algum_convenio,Variação   /   depois menos antes,8
+2,3420.77777777778,0,9,,,cauc_algum_convenio,Variação   /   depois menos antes,3
+1,-5551.8125,0.203125,16,,,cauc_algum_convenio,Variação   /   depois menos antes,5
+2,4460.6,0.116666666666667,15,,,cauc_algum_convenio,Variação   /   depois menos antes,4
+1,-3564.6875,0.078125,16,,,cauc_algum_convenio,Variação   /   depois menos antes,3
+2,2473.8125,0.09375,16,,,cauc_algum_convenio,Variação   /   depois menos antes,2
+2,8591.78571428572,0.107142857142857,14,,,cauc_algum_convenio,Variação   /   depois menos antes,8
+2,1666,0.111111111111111,9,,,cauc_algum_convenio,Variação   /   depois menos antes,1
+2,6401.53846153846,0.0769230769230769,13,,,cauc_algum_convenio,Variação   /   depois menos antes,6
+2,549.6875,0.15625,16,,,cauc_algum_convenio,Variação   /   depois menos antes,0
+1,-469.333333333333,0.125,6,,,cauc_algum_convenio,Variação   /   depois menos antes,0
+2,9598.6,-0.2,5,,,cauc_algum_convenio,Variação   /   depois menos antes,9
+1,-1524.3125,0.0625,16,,,cauc_algum_convenio,Variação   /   depois menos antes,1
+1,-7474.9,0.0625,20,,,cauc_algum_convenio,Variação   /   depois menos antes,7
+1,-4492.55555555556,0.0972222222222222,18,,,cauc_algum_convenio,Variação   /   depois menos antes,4
+1,-2522.4,1.86666666666667,15,,,cauc_n_convenios,Antes   /   2014–2017,2
+2,5553.22222222222,2.55555555555556,9,,,cauc_n_convenios,Antes   /   2014–2017,5
+2,7399.9375,3.0625,16,,,cauc_n_convenios,Antes   /   2014–2017,7
+1,-6474.5,2.91071428571429,14,,,cauc_n_convenios,Antes   /   2014–2017,6
+1,-9538.63157894737,3.01315789473684,19,,,cauc_n_convenios,Antes   /   2014–2017,9
+1,-8457.45161290323,2.0241935483871,31,,,cauc_n_convenios,Antes   /   2014–2017,8
+2,3420.77777777778,2.30555555555556,9,,,cauc_n_convenios,Antes   /   2014–2017,3
+1,-5551.8125,1.984375,16,,,cauc_n_convenios,Antes   /   2014–2017,5
+2,4460.6,2.15,15,,,cauc_n_convenios,Antes   /   2014–2017,4
+1,-3564.6875,2.15625,16,,,cauc_n_convenios,Antes   /   2014–2017,3
+2,2473.8125,2.625,16,,,cauc_n_convenios,Antes   /   2014–2017,2
+2,8591.78571428572,2.78571428571429,14,,,cauc_n_convenios,Antes   /   2014–2017,8
+2,1666,2.30555555555556,9,,,cauc_n_convenios,Antes   /   2014–2017,1
+2,6401.53846153846,2.32692307692308,13,,,cauc_n_convenios,Antes   /   2014–2017,6
+2,549.6875,2.265625,16,,,cauc_n_convenios,Antes   /   2014–2017,0
+1,-469.333333333333,2.5,6,,,cauc_n_convenios,Antes   /   2014–2017,0
+2,9598.6,2.2,5,,,cauc_n_convenios,Antes   /   2014–2017,9
+1,-1524.3125,2.703125,16,,,cauc_n_convenios,Antes   /   2014–2017,1
+1,-7474.9,1.8125,20,,,cauc_n_convenios,Antes   /   2014–2017,7
+1,-4492.55555555556,2.08333333333333,18,,,cauc_n_convenios,Antes   /   2014–2017,4
+1,-2522.4,3.26666666666667,15,,,cauc_n_convenios,Depois   /   2018–2019,2
+2,5553.22222222222,3.55555555555556,9,,,cauc_n_convenios,Depois   /   2018–2019,5
+2,7399.9375,3.34375,16,,,cauc_n_convenios,Depois   /   2018–2019,7
+1,-6474.5,3,14,,,cauc_n_convenios,Depois   /   2018–2019,6
+1,-9538.63157894737,3.05263157894737,19,,,cauc_n_convenios,Depois   /   2018–2019,9
+1,-8457.45161290323,2.48387096774194,31,,,cauc_n_convenios,Depois   /   2018–2019,8
+2,3420.77777777778,2.05555555555556,9,,,cauc_n_convenios,Depois   /   2018–2019,3
+1,-5551.8125,2.4375,16,,,cauc_n_convenios,Depois   /   2018–2019,5
+2,4460.6,2.53333333333333,15,,,cauc_n_convenios,Depois   /   2018–2019,4
+1,-3564.6875,2.625,16,,,cauc_n_convenios,Depois   /   2018–2019,3
+2,2473.8125,2.5625,16,,,cauc_n_convenios,Depois   /   2018–2019,2
+2,8591.78571428572,1.67857142857143,14,,,cauc_n_convenios,Depois   /   2018–2019,8
+2,1666,2.88888888888889,9,,,cauc_n_convenios,Depois   /   2018–2019,1
+2,6401.53846153846,2.38461538461538,13,,,cauc_n_convenios,Depois   /   2018–2019,6
+2,549.6875,3.40625,16,,,cauc_n_convenios,Depois   /   2018–2019,0
+1,-469.333333333333,2.41666666666667,6,,,cauc_n_convenios,Depois   /   2018–2019,0
+2,9598.6,1.8,5,,,cauc_n_convenios,Depois   /   2018–2019,9
+1,-1524.3125,3.28125,16,,,cauc_n_convenios,Depois   /   2018–2019,1
+1,-7474.9,3.05,20,,,cauc_n_convenios,Depois   /   2018–2019,7
+1,-4492.55555555556,2.72222222222222,18,,,cauc_n_convenios,Depois   /   2018–2019,4
+1,-2522.4,1.4,15,,,cauc_n_convenios,Variação   /   depois menos antes,2
+2,5553.22222222222,1,9,,,cauc_n_convenios,Variação   /   depois menos antes,5
+2,7399.9375,0.28125,16,,,cauc_n_convenios,Variação   /   depois menos antes,7
+1,-6474.5,0.0892857142857143,14,,,cauc_n_convenios,Variação   /   depois menos antes,6
+1,-9538.63157894737,0.0394736842105263,19,,,cauc_n_convenios,Variação   /   depois menos antes,9
+1,-8457.45161290323,0.459677419354839,31,,,cauc_n_convenios,Variação   /   depois menos antes,8
+2,3420.77777777778,-0.25,9,,,cauc_n_convenios,Variação   /   depois menos antes,3
+1,-5551.8125,0.453125,16,,,cauc_n_convenios,Variação   /   depois menos antes,5
+2,4460.6,0.383333333333333,15,,,cauc_n_convenios,Variação   /   depois menos antes,4
+1,-3564.6875,0.46875,16,,,cauc_n_convenios,Variação   /   depois menos antes,3
+2,2473.8125,-0.0625,16,,,cauc_n_convenios,Variação   /   depois menos antes,2
+2,8591.78571428572,-1.10714285714286,14,,,cauc_n_convenios,Variação   /   depois menos antes,8
+2,1666,0.583333333333333,9,,,cauc_n_convenios,Variação   /   depois menos antes,1
+2,6401.53846153846,0.0576923076923077,13,,,cauc_n_convenios,Variação   /   depois menos antes,6
+2,549.6875,1.140625,16,,,cauc_n_convenios,Variação   /   depois menos antes,0
+1,-469.333333333333,-0.0833333333333333,6,,,cauc_n_convenios,Variação   /   depois menos antes,0
+2,9598.6,-0.4,5,,,cauc_n_convenios,Variação   /   depois menos antes,9
+1,-1524.3125,0.578125,16,,,cauc_n_convenios,Variação   /   depois menos antes,1
+1,-7474.9,1.2375,20,,,cauc_n_convenios,Variação   /   depois menos antes,7
+1,-4492.55555555556,0.638888888888889,18,,,cauc_n_convenios,Variação   /   depois menos antes,4
+1,-2522.4,30.7257943849069,15,,,cauc_vl_convenios_pc,Antes   /   2014–2017,2
+2,5553.22222222222,39.6341254354718,9,,,cauc_vl_convenios_pc,Antes   /   2014–2017,5
+2,7399.9375,61.8788917387046,16,,,cauc_vl_convenios_pc,Antes   /   2014–2017,7
+1,-6474.5,61.3662155485148,14,,,cauc_vl_convenios_pc,Antes   /   2014–2017,6
+1,-9538.63157894737,49.8911474340221,19,,,cauc_vl_convenios_pc,Antes   /   2014–2017,9
+1,-8457.45161290323,40.1160907900819,31,,,cauc_vl_convenios_pc,Antes   /   2014–2017,8
+2,3420.77777777778,39.8395940149157,9,,,cauc_vl_convenios_pc,Antes   /   2014–2017,3
+1,-5551.8125,53.83409074419,16,,,cauc_vl_convenios_pc,Antes   /   2014–2017,5
+2,4460.6,42.5125627419316,15,,,cauc_vl_convenios_pc,Antes   /   2014–2017,4
+1,-3564.6875,48.0989564133688,16,,,cauc_vl_convenios_pc,Antes   /   2014–2017,3
+2,2473.8125,49.3414253930904,16,,,cauc_vl_convenios_pc,Antes   /   2014–2017,2
+2,8591.78571428572,60.0054089298871,14,,,cauc_vl_convenios_pc,Antes   /   2014–2017,8
+2,1666,54.7385459503437,9,,,cauc_vl_convenios_pc,Antes   /   2014–2017,1
+2,6401.53846153846,50.1200189078554,13,,,cauc_vl_convenios_pc,Antes   /   2014–2017,6
+2,549.6875,29.6910436064014,16,,,cauc_vl_convenios_pc,Antes   /   2014–2017,0
+1,-469.333333333333,28.2943118467947,6,,,cauc_vl_convenios_pc,Antes   /   2014–2017,0
+2,9598.6,64.4217601908578,5,,,cauc_vl_convenios_pc,Antes   /   2014–2017,9
+1,-1524.3125,44.7113773959654,16,,,cauc_vl_convenios_pc,Antes   /   2014–2017,1
+1,-7474.9,37.128863630918,20,,,cauc_vl_convenios_pc,Antes   /   2014–2017,7
+1,-4492.55555555556,28.3266249113542,18,,,cauc_vl_convenios_pc,Antes   /   2014–2017,4
+1,-2522.4,81.2151733531642,15,,,cauc_vl_convenios_pc,Depois   /   2018–2019,2
+2,5553.22222222222,46.9039708358468,9,,,cauc_vl_convenios_pc,Depois   /   2018–2019,5
+2,7399.9375,54.5378925294455,16,,,cauc_vl_convenios_pc,Depois   /   2018–2019,7
+1,-6474.5,66.6404402088103,14,,,cauc_vl_convenios_pc,Depois   /   2018–2019,6
+1,-9538.63157894737,78.5973579500569,19,,,cauc_vl_convenios_pc,Depois   /   2018–2019,9
+1,-8457.45161290323,58.4434518078449,31,,,cauc_vl_convenios_pc,Depois   /   2018–2019,8
+2,3420.77777777778,36.1867033403751,9,,,cauc_vl_convenios_pc,Depois   /   2018–2019,3
+1,-5551.8125,57.7173520453281,16,,,cauc_vl_convenios_pc,Depois   /   2018–2019,5
+2,4460.6,57.7290245808121,15,,,cauc_vl_convenios_pc,Depois   /   2018–2019,4
+1,-3564.6875,46.2406569637462,16,,,cauc_vl_convenios_pc,Depois   /   2018–2019,3
+2,2473.8125,47.0805997882595,16,,,cauc_vl_convenios_pc,Depois   /   2018–2019,2
+2,8591.78571428572,25.0796416356575,14,,,cauc_vl_convenios_pc,Depois   /   2018–2019,8
+2,1666,159.462992732514,9,,,cauc_vl_convenios_pc,Depois   /   2018–2019,1
+2,6401.53846153846,36.4971787927966,13,,,cauc_vl_convenios_pc,Depois   /   2018–2019,6
+2,549.6875,42.9386427681408,16,,,cauc_vl_convenios_pc,Depois   /   2018–2019,0
+1,-469.333333333333,42.1515017045055,6,,,cauc_vl_convenios_pc,Depois   /   2018–2019,0
+2,9598.6,29.3401112875366,5,,,cauc_vl_convenios_pc,Depois   /   2018–2019,9
+1,-1524.3125,65.6345151776786,16,,,cauc_vl_convenios_pc,Depois   /   2018–2019,1
+1,-7474.9,88.0963766782714,20,,,cauc_vl_convenios_pc,Depois   /   2018–2019,7
+1,-4492.55555555556,34.5584168841979,18,,,cauc_vl_convenios_pc,Depois   /   2018–2019,4
+1,-2522.4,50.4893789682573,15,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,2
+2,5553.22222222222,7.26984540037501,9,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,5
+2,7399.9375,-7.34099920925916,16,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,7
+1,-6474.5,5.2742246602955,14,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,6
+1,-9538.63157894737,28.7062105160348,19,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,9
+1,-8457.45161290323,18.3273610177631,31,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,8
+2,3420.77777777778,-3.65289067454065,9,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,3
+1,-5551.8125,3.88326130113807,16,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,5
+2,4460.6,15.2164618388805,15,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,4
+1,-3564.6875,-1.85829944962265,16,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,3
+2,2473.8125,-2.26082560483083,16,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,2
+2,8591.78571428572,-34.9257672942296,14,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,8
+2,1666,104.724446782171,9,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,1
+2,6401.53846153846,-13.6228401150588,13,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,6
+2,549.6875,13.2475991617394,16,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,0
+1,-469.333333333333,13.8571898577108,6,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,0
+2,9598.6,-35.0816489033212,5,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,9
+1,-1524.3125,20.9231377817132,16,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,1
+1,-7474.9,50.9675130473534,20,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,7
+1,-4492.55555555556,6.23179197284369,18,,,cauc_vl_convenios_pc,Variação   /   depois menos antes,4
+1,-2522.4,20.2961155092746,15,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,2
+2,5553.22222222222,17.2246972332469,9,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,5
+2,7399.9375,32.011637183686,16,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,7
+1,-6474.5,29.4179649617942,14,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,6
+1,-9538.63157894737,30.5921599635239,19,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,9
+1,-8457.45161290323,22.5818401036251,31,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,8
+2,3420.77777777778,23.9023591292084,9,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,3
+1,-5551.8125,19.1231246012414,16,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,5
+2,4460.6,25.1251538243862,15,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,4
+1,-3564.6875,24.2688092603719,16,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,3
+2,2473.8125,31.7839727375222,16,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,2
+2,8591.78571428572,32.0083318841467,14,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,8
+2,1666,26.8319451366111,9,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,1
+2,6401.53846153846,24.6055346784733,13,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,6
+2,549.6875,18.4138499209453,16,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,0
+1,-469.333333333333,24.5063994781176,6,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,0
+2,9598.6,25.7709342430731,5,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,9
+1,-1524.3125,27.2595604300383,16,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,1
+1,-7474.9,16.680873650974,20,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,7
+1,-4492.55555555556,17.0985527701706,18,,,cauc_vl_desembolso_pc,Antes   /   2014–2017,4
+1,-2522.4,23.3913867536494,15,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,2
+2,5553.22222222222,32.307702656602,9,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,5
+2,7399.9375,50.9111399560302,16,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,7
+1,-6474.5,43.3649667378178,14,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,6
+1,-9538.63157894737,38.1163430875106,19,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,9
+1,-8457.45161290323,28.1818863782398,31,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,8
+2,3420.77777777778,22.9666166723867,9,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,3
+1,-5551.8125,22.3958722766406,16,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,5
+2,4460.6,42.2141084875011,15,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,4
+1,-3564.6875,34.2116624146352,16,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,3
+2,2473.8125,40.3082048219881,16,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,2
+2,8591.78571428572,39.8524001595569,14,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,8
+2,1666,50.5063473259121,9,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,1
+2,6401.53846153846,47.1523097777028,13,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,6
+2,549.6875,20.8279964202189,16,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,0
+1,-469.333333333333,28.6102264833322,6,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,0
+2,9598.6,20.5489886432732,5,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,9
+1,-1524.3125,40.2422398753663,16,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,1
+1,-7474.9,24.2968489872527,20,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,7
+1,-4492.55555555556,16.7584098319532,18,,,cauc_vl_desembolso_pc,Depois   /   2018–2019,4
+1,-2522.4,3.09527124437479,15,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,2
+2,5553.22222222222,15.083005423355,9,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,5
+2,7399.9375,18.8995027723443,16,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,7
+1,-6474.5,13.9470017760235,14,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,6
+1,-9538.63157894737,7.52418312398672,19,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,9
+1,-8457.45161290323,5.60004627461471,31,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,8
+2,3420.77777777778,-0.935742456821707,9,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,3
+1,-5551.8125,3.27274767539916,16,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,5
+2,4460.6,17.0889546631149,15,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,4
+1,-3564.6875,9.94285315426328,16,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,3
+2,2473.8125,8.52423208446595,16,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,2
+2,8591.78571428572,7.84406827541019,14,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,8
+2,1666,23.674402189301,9,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,1
+2,6401.53846153846,22.5467750992294,13,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,6
+2,549.6875,2.41414649927354,16,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,0
+1,-469.333333333333,4.10382700521457,6,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,0
+2,9598.6,-5.22194559979988,5,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,9
+1,-1524.3125,12.982679445328,16,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,1
+1,-7474.9,7.61597533627871,20,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,7
+1,-4492.55555555556,-0.340142938217388,18,,,cauc_vl_desembolso_pc,Variação   /   depois menos antes,4
+1,-2548.76923076923,-53.6287283144596,13,,,contas_deficit_pc,Antes   /   2014–2017,2
+2,5509,25.7645338398761,8,,,contas_deficit_pc,Antes   /   2014–2017,5
+2,7365.28571428572,112.197107250027,14,,,contas_deficit_pc,Antes   /   2014–2017,7
+1,-9559,-2.31677373361332,16,,,contas_deficit_pc,Antes   /   2014–2017,9
+1,-8450.61538461539,-25.7302137558911,26,,,contas_deficit_pc,Antes   /   2014–2017,8
+2,3420.77777777778,-132.999689369696,9,,,contas_deficit_pc,Antes   /   2014–2017,3
+2,4460.6,-139.697537071151,15,,,contas_deficit_pc,Antes   /   2014–2017,4
+1,-5596.85714285714,-33.4214659439217,14,,,contas_deficit_pc,Antes   /   2014–2017,5
+1,-3564.6875,37.7850847928502,16,,,contas_deficit_pc,Antes   /   2014–2017,3
+2,8562.38461538462,62.9022184413804,13,,,contas_deficit_pc,Antes   /   2014–2017,8
+2,1666,-19.864352462535,9,,,contas_deficit_pc,Antes   /   2014–2017,1
+2,6376.16666666667,-7.72189865284017,12,,,contas_deficit_pc,Antes   /   2014–2017,6
+2,563.266666666667,-19.7286598872813,15,,,contas_deficit_pc,Antes   /   2014–2017,0
+1,-602.5,44.6572879719424,4,,,contas_deficit_pc,Antes   /   2014–2017,0
+2,2449.46666666667,-98.1422926813337,15,,,contas_deficit_pc,Antes   /   2014–2017,2
+2,9598.6,-433.900431428681,5,,,contas_deficit_pc,Antes   /   2014–2017,9
+1,-7479.41176470588,-22.5935878105579,17,,,contas_deficit_pc,Antes   /   2014–2017,7
+1,-6442.66666666667,-16.6751098048402,12,,,contas_deficit_pc,Antes   /   2014–2017,6
+1,-1571.85714285714,-73.8495086532598,14,,,contas_deficit_pc,Antes   /   2014–2017,1
+1,-4492.55555555556,-14.2476917764432,18,,,contas_deficit_pc,Antes   /   2014–2017,4
+1,-2548.76923076923,-97.7999059712956,13,,,contas_deficit_pc,Depois   /   2018–2019,2
+2,5509,-20.092961341938,8,,,contas_deficit_pc,Depois   /   2018–2019,5
+2,7365.28571428572,-92.0974460841018,14,,,contas_deficit_pc,Depois   /   2018–2019,7
+1,-9559,-90.1990497373367,16,,,contas_deficit_pc,Depois   /   2018–2019,9
+1,-8450.61538461539,-25.924302283954,26,,,contas_deficit_pc,Depois   /   2018–2019,8
+2,3420.77777777778,-155.141521876435,9,,,contas_deficit_pc,Depois   /   2018–2019,3
+2,4460.6,-50.2387341831986,15,,,contas_deficit_pc,Depois   /   2018–2019,4
+1,-5596.85714285714,-24.7375767617511,14,,,contas_deficit_pc,Depois   /   2018–2019,5
+1,-3564.6875,10.496685494844,16,,,contas_deficit_pc,Depois   /   2018–2019,3
+2,8562.38461538462,-130.611834763431,13,,,contas_deficit_pc,Depois   /   2018–2019,8
+2,1666,51.303121843508,9,,,contas_deficit_pc,Depois   /   2018–2019,1
+2,6376.16666666667,-13.7692617617455,12,,,contas_deficit_pc,Depois   /   2018–2019,6
+2,563.266666666667,-115.269890604377,15,,,contas_deficit_pc,Depois   /   2018–2019,0
+1,-602.5,8.25509465596156,4,,,contas_deficit_pc,Depois   /   2018–2019,0
+2,2449.46666666667,-88.7005168342642,15,,,contas_deficit_pc,Depois   /   2018–2019,2
+2,9598.6,-349.41525502332,5,,,contas_deficit_pc,Depois   /   2018–2019,9
+1,-7479.41176470588,-12.8289852864234,17,,,contas_deficit_pc,Depois   /   2018–2019,7
+1,-6442.66666666667,-25.619919797369,12,,,contas_deficit_pc,Depois   /   2018–2019,6
+1,-1571.85714285714,-28.1293446202905,14,,,contas_deficit_pc,Depois   /   2018–2019,1
+1,-4492.55555555556,-91.4438351967322,18,,,contas_deficit_pc,Depois   /   2018–2019,4
+1,-2548.76923076923,-44.171177656836,13,,,contas_deficit_pc,Variação   /   depois menos antes,2
+2,5509,-45.8574951818141,8,,,contas_deficit_pc,Variação   /   depois menos antes,5
+2,7365.28571428572,-204.294553334129,14,,,contas_deficit_pc,Variação   /   depois menos antes,7
+1,-9559,-87.8822760037234,16,,,contas_deficit_pc,Variação   /   depois menos antes,9
+1,-8450.61538461539,-0.194088528062929,26,,,contas_deficit_pc,Variação   /   depois menos antes,8
+2,3420.77777777778,-22.141832506739,9,,,contas_deficit_pc,Variação   /   depois menos antes,3
+2,4460.6,89.4588028879523,15,,,contas_deficit_pc,Variação   /   depois menos antes,4
+1,-5596.85714285714,8.68388918217056,14,,,contas_deficit_pc,Variação   /   depois menos antes,5
+1,-3564.6875,-27.2883992980062,16,,,contas_deficit_pc,Variação   /   depois menos antes,3
+2,8562.38461538462,-193.514053204812,13,,,contas_deficit_pc,Variação   /   depois menos antes,8
+2,1666,71.167474306043,9,,,contas_deficit_pc,Variação   /   depois menos antes,1
+2,6376.16666666667,-6.0473631089053,12,,,contas_deficit_pc,Variação   /   depois menos antes,6
+2,563.266666666667,-95.5412307170957,15,,,contas_deficit_pc,Variação   /   depois menos antes,0
+1,-602.5,-36.4021933159808,4,,,contas_deficit_pc,Variação   /   depois menos antes,0
+2,2449.46666666667,9.4417758470695,15,,,contas_deficit_pc,Variação   /   depois menos antes,2
+2,9598.6,84.4851764053608,5,,,contas_deficit_pc,Variação   /   depois menos antes,9
+1,-7479.41176470588,9.76460252413451,17,,,contas_deficit_pc,Variação   /   depois menos antes,7
+1,-6442.66666666667,-8.94480999252877,12,,,contas_deficit_pc,Variação   /   depois menos antes,6
+1,-1571.85714285714,45.7201640329693,14,,,contas_deficit_pc,Variação   /   depois menos antes,1
+1,-4492.55555555556,-77.196143420289,18,,,contas_deficit_pc,Variação   /   depois menos antes,4
+1,-2548.76923076923,1925.24070354743,13,,,contas_hiato_pc,Antes   /   2014–2017,2
+2,5509,1868.94537700191,8,,,contas_hiato_pc,Antes   /   2014–2017,5
+2,7365.28571428572,2110.49773734199,14,,,contas_hiato_pc,Antes   /   2014–2017,7
+1,-9559,2460.76192666335,16,,,contas_hiato_pc,Antes   /   2014–2017,9
+1,-8450.61538461539,2170.7508961182,26,,,contas_hiato_pc,Antes   /   2014–2017,8
+2,3420.77777777778,2029.67684446923,9,,,contas_hiato_pc,Antes   /   2014–2017,3
+2,4460.6,2034.32609924108,15,,,contas_hiato_pc,Antes   /   2014–2017,4
+1,-5596.85714285714,1928.31817117794,14,,,contas_hiato_pc,Antes   /   2014–2017,5
+1,-3564.6875,1872.18568091341,16,,,contas_hiato_pc,Antes   /   2014–2017,3
+2,8562.38461538462,1904.58006724786,13,,,contas_hiato_pc,Antes   /   2014–2017,8
+2,1666,1785.80603128535,9,,,contas_hiato_pc,Antes   /   2014–2017,1
+2,6376.16666666667,1800.03297135419,12,,,contas_hiato_pc,Antes   /   2014–2017,6
+2,563.266666666667,1980.52373027587,15,,,contas_hiato_pc,Antes   /   2014–2017,0
+1,-602.5,1669.80173808902,4,,,contas_hiato_pc,Antes   /   2014–2017,0
+2,2449.46666666667,1883.04141618155,15,,,contas_hiato_pc,Antes   /   2014–2017,2
+2,9598.6,2640.15251473504,5,,,contas_hiato_pc,Antes   /   2014–2017,9
+1,-7479.41176470588,2046.05348926989,17,,,contas_hiato_pc,Antes   /   2014–2017,7
+1,-6442.66666666667,1836.91981142218,12,,,contas_hiato_pc,Antes   /   2014–2017,6
+1,-1571.85714285714,1887.48980126681,14,,,contas_hiato_pc,Antes   /   2014–2017,1
+1,-4492.55555555556,2170.88086514995,18,,,contas_hiato_pc,Antes   /   2014–2017,4
+1,-2548.76923076923,1973.03224369486,13,,,contas_hiato_pc,Depois   /   2018–2019,2
+2,5509,1916.10713297753,8,,,contas_hiato_pc,Depois   /   2018–2019,5
+2,7365.28571428572,1980.42025122335,14,,,contas_hiato_pc,Depois   /   2018–2019,7
+1,-9559,2378.63696973253,16,,,contas_hiato_pc,Depois   /   2018–2019,9
+1,-8450.61538461539,2271.68883670385,26,,,contas_hiato_pc,Depois   /   2018–2019,8
+2,3420.77777777778,2174.17957749397,9,,,contas_hiato_pc,Depois   /   2018–2019,3
+2,4460.6,2133.88890461879,15,,,contas_hiato_pc,Depois   /   2018–2019,4
+1,-5596.85714285714,2077.94030125871,14,,,contas_hiato_pc,Depois   /   2018–2019,5
+1,-3564.6875,1973.8992024194,16,,,contas_hiato_pc,Depois   /   2018–2019,3
+2,8562.38461538462,1738.65168174916,13,,,contas_hiato_pc,Depois   /   2018–2019,8
+2,1666,2011.44980481537,9,,,contas_hiato_pc,Depois   /   2018–2019,1
+2,6376.16666666667,1827.09033880654,12,,,contas_hiato_pc,Depois   /   2018–2019,6
+2,563.266666666667,2009.80931758583,15,,,contas_hiato_pc,Depois   /   2018–2019,0
+1,-602.5,1672.93622856293,4,,,contas_hiato_pc,Depois   /   2018–2019,0
+2,2449.46666666667,2056.59309596986,15,,,contas_hiato_pc,Depois   /   2018–2019,2
+2,9598.6,2716.92672826969,5,,,contas_hiato_pc,Depois   /   2018–2019,9
+1,-7479.41176470588,2098.19396730928,17,,,contas_hiato_pc,Depois   /   2018–2019,7
+1,-6442.66666666667,1947.80096080551,12,,,contas_hiato_pc,Depois   /   2018–2019,6
+1,-1571.85714285714,2145.24662831351,14,,,contas_hiato_pc,Depois   /   2018–2019,1
+1,-4492.55555555556,2158.85953881357,18,,,contas_hiato_pc,Depois   /   2018–2019,4
+1,-2548.76923076923,47.7915401474265,13,,,contas_hiato_pc,Variação   /   depois menos antes,2
+2,5509,47.1617559756262,8,,,contas_hiato_pc,Variação   /   depois menos antes,5
+2,7365.28571428572,-130.077486118635,14,,,contas_hiato_pc,Variação   /   depois menos antes,7
+1,-9559,-82.1249569308231,16,,,contas_hiato_pc,Variação   /   depois menos antes,9
+1,-8450.61538461539,100.937940585654,26,,,contas_hiato_pc,Variação   /   depois menos antes,8
+2,3420.77777777778,144.502733024739,9,,,contas_hiato_pc,Variação   /   depois menos antes,3
+2,4460.6,99.5628053777085,15,,,contas_hiato_pc,Variação   /   depois menos antes,4
+1,-5596.85714285714,149.622130080771,14,,,contas_hiato_pc,Variação   /   depois menos antes,5
+1,-3564.6875,101.713521505991,16,,,contas_hiato_pc,Variação   /   depois menos antes,3
+2,8562.38461538462,-165.928385498702,13,,,contas_hiato_pc,Variação   /   depois menos antes,8
+2,1666,225.643773530021,9,,,contas_hiato_pc,Variação   /   depois menos antes,1
+2,6376.16666666667,27.0573674523571,12,,,contas_hiato_pc,Variação   /   depois menos antes,6
+2,563.266666666667,29.2855873099585,15,,,contas_hiato_pc,Variação   /   depois menos antes,0
+1,-602.5,3.13449047390162,4,,,contas_hiato_pc,Variação   /   depois menos antes,0
+2,2449.46666666667,173.551679788311,15,,,contas_hiato_pc,Variação   /   depois menos antes,2
+2,9598.6,76.7742135346494,5,,,contas_hiato_pc,Variação   /   depois menos antes,9
+1,-7479.41176470588,52.1404780393939,17,,,contas_hiato_pc,Variação   /   depois menos antes,7
+1,-6442.66666666667,110.88114938333,12,,,contas_hiato_pc,Variação   /   depois menos antes,6
+1,-1571.85714285714,257.7568270467,14,,,contas_hiato_pc,Variação   /   depois menos antes,1
+1,-4492.55555555556,-12.0213263363857,18,,,contas_hiato_pc,Variação   /   depois menos antes,4
+1,-2548.76923076923,165.784623633446,13,,,contas_investimento_pc,Antes   /   2014–2017,2
+2,5509,136.52524861628,8,,,contas_investimento_pc,Antes   /   2014–2017,5
+2,7365.28571428572,182.748629851798,14,,,contas_investimento_pc,Antes   /   2014–2017,7
+1,-9559,222.533209714215,16,,,contas_investimento_pc,Antes   /   2014–2017,9
+1,-8450.61538461539,195.285333984645,26,,,contas_investimento_pc,Antes   /   2014–2017,8
+2,3420.77777777778,224.858712934493,9,,,contas_investimento_pc,Antes   /   2014–2017,3
+2,4460.6,263.152447292626,15,,,contas_investimento_pc,Antes   /   2014–2017,4
+1,-5596.85714285714,196.767000689014,14,,,contas_investimento_pc,Antes   /   2014–2017,5
+1,-3564.6875,162.595493104658,16,,,contas_investimento_pc,Antes   /   2014–2017,3
+2,8562.38461538462,155.206275834371,13,,,contas_investimento_pc,Antes   /   2014–2017,8
+2,1666,176.85893287379,9,,,contas_investimento_pc,Antes   /   2014–2017,1
+2,6376.16666666667,168.811997163362,12,,,contas_investimento_pc,Antes   /   2014–2017,6
+2,563.266666666667,159.250216872864,15,,,contas_investimento_pc,Antes   /   2014–2017,0
+1,-602.5,223.321120869909,4,,,contas_investimento_pc,Antes   /   2014–2017,0
+2,2449.46666666667,202.570721218267,15,,,contas_investimento_pc,Antes   /   2014–2017,2
+2,9598.6,338.140682756783,5,,,contas_investimento_pc,Antes   /   2014–2017,9
+1,-7479.41176470588,234.324380096235,17,,,contas_investimento_pc,Antes   /   2014–2017,7
+1,-6442.66666666667,162.33942080544,12,,,contas_investimento_pc,Antes   /   2014–2017,6
+1,-1571.85714285714,240.745280264962,14,,,contas_investimento_pc,Antes   /   2014–2017,1
+1,-4492.55555555556,300.377658078568,18,,,contas_investimento_pc,Antes   /   2014–2017,4
+1,-2548.76923076923,136.495593072822,13,,,contas_investimento_pc,Depois   /   2018–2019,2
+2,5509,136.014893330428,8,,,contas_investimento_pc,Depois   /   2018–2019,5
+2,7365.28571428572,132.508577822375,14,,,contas_investimento_pc,Depois   /   2018–2019,7
+1,-9559,161.647992104355,16,,,contas_investimento_pc,Depois   /   2018–2019,9
+1,-8450.61538461539,197.900314828739,26,,,contas_investimento_pc,Depois   /   2018–2019,8
+2,3420.77777777778,186.620083817463,9,,,contas_investimento_pc,Depois   /   2018–2019,3
+2,4460.6,208.265893784041,15,,,contas_investimento_pc,Depois   /   2018–2019,4
+1,-5596.85714285714,175.819165747457,14,,,contas_investimento_pc,Depois   /   2018–2019,5
+1,-3564.6875,166.260163581826,16,,,contas_investimento_pc,Depois   /   2018–2019,3
+2,8562.38461538462,133.431617034446,13,,,contas_investimento_pc,Depois   /   2018–2019,8
+2,1666,222.506541155672,9,,,contas_investimento_pc,Depois   /   2018–2019,1
+2,6376.16666666667,145.451347906059,12,,,contas_investimento_pc,Depois   /   2018–2019,6
+2,563.266666666667,165.57951722728,15,,,contas_investimento_pc,Depois   /   2018–2019,0
+1,-602.5,174.261513220537,4,,,contas_investimento_pc,Depois   /   2018–2019,0
+2,2449.46666666667,207.643361472586,15,,,contas_investimento_pc,Depois   /   2018–2019,2
+2,9598.6,233.816142871935,5,,,contas_investimento_pc,Depois   /   2018–2019,9
+1,-7479.41176470588,212.733456144449,17,,,contas_investimento_pc,Depois   /   2018–2019,7
+1,-6442.66666666667,169.291720846596,12,,,contas_investimento_pc,Depois   /   2018–2019,6
+1,-1571.85714285714,267.662789839022,14,,,contas_investimento_pc,Depois   /   2018–2019,1
+1,-4492.55555555556,216.550574749822,18,,,contas_investimento_pc,Depois   /   2018–2019,4
+1,-2548.76923076923,-29.2890305606238,13,,,contas_investimento_pc,Variação   /   depois menos antes,2
+2,5509,-0.510355285852478,8,,,contas_investimento_pc,Variação   /   depois menos antes,5
+2,7365.28571428572,-50.2400520294226,14,,,contas_investimento_pc,Variação   /   depois menos antes,7
+1,-9559,-60.8852176098599,16,,,contas_investimento_pc,Variação   /   depois menos antes,9
+1,-8450.61538461539,2.61498084409436,26,,,contas_investimento_pc,Variação   /   depois menos antes,8
+2,3420.77777777778,-38.23862911703,9,,,contas_investimento_pc,Variação   /   depois menos antes,3
+2,4460.6,-54.8865535085851,15,,,contas_investimento_pc,Variação   /   depois menos antes,4
+1,-5596.85714285714,-20.9478349415567,14,,,contas_investimento_pc,Variação   /   depois menos antes,5
+1,-3564.6875,3.66467047716717,16,,,contas_investimento_pc,Variação   /   depois menos antes,3
+2,8562.38461538462,-21.7746587999248,13,,,contas_investimento_pc,Variação   /   depois menos antes,8
+2,1666,45.6476082818817,9,,,contas_investimento_pc,Variação   /   depois menos antes,1
+2,6376.16666666667,-23.3606492573031,12,,,contas_investimento_pc,Variação   /   depois menos antes,6
+2,563.266666666667,6.32930035441613,15,,,contas_investimento_pc,Variação   /   depois menos antes,0
+1,-602.5,-49.0596076493714,4,,,contas_investimento_pc,Variação   /   depois menos antes,0
+2,2449.46666666667,5.07264025431904,15,,,contas_investimento_pc,Variação   /   depois menos antes,2
+2,9598.6,-104.324539884848,5,,,contas_investimento_pc,Variação   /   depois menos antes,9
+1,-7479.41176470588,-21.590923951786,17,,,contas_investimento_pc,Variação   /   depois menos antes,7
+1,-6442.66666666667,6.95230004115687,12,,,contas_investimento_pc,Variação   /   depois menos antes,6
+1,-1571.85714285714,26.91750957406,14,,,contas_investimento_pc,Variação   /   depois menos antes,1
+1,-4492.55555555556,-83.8270833287457,18,,,contas_investimento_pc,Variação   /   depois menos antes,4
+1,-2548.76923076923,296.433399414871,13,,,contas_tributos_pc,Antes   /   2014–2017,2
+2,5509,229.128502824996,8,,,contas_tributos_pc,Antes   /   2014–2017,5
+2,7365.28571428572,369.23959133423,14,,,contas_tributos_pc,Antes   /   2014–2017,7
+1,-9559,310.584068606953,16,,,contas_tributos_pc,Antes   /   2014–2017,9
+1,-8450.61538461539,246.781920381301,26,,,contas_tributos_pc,Antes   /   2014–2017,8
+2,3420.77777777778,349.874055070837,9,,,contas_tributos_pc,Antes   /   2014–2017,3
+2,4460.6,407.84433845497,15,,,contas_tributos_pc,Antes   /   2014–2017,4
+1,-5596.85714285714,312.929691966835,14,,,contas_tributos_pc,Antes   /   2014–2017,5
+1,-3564.6875,305.725185992811,16,,,contas_tributos_pc,Antes   /   2014–2017,3
+2,8562.38461538462,270.067011346956,13,,,contas_tributos_pc,Antes   /   2014–2017,8
+2,1666,293.863152011563,9,,,contas_tributos_pc,Antes   /   2014–2017,1
+2,6376.16666666667,245.642021811964,12,,,contas_tributos_pc,Antes   /   2014–2017,6
+2,563.266666666667,335.592579537061,15,,,contas_tributos_pc,Antes   /   2014–2017,0
+1,-602.5,310.117121530956,4,,,contas_tributos_pc,Antes   /   2014–2017,0
+2,2449.46666666667,387.27461728199,15,,,contas_tributos_pc,Antes   /   2014–2017,2
+2,9598.6,903.949981379847,5,,,contas_tributos_pc,Antes   /   2014–2017,9
+1,-7479.41176470588,300.65273200923,17,,,contas_tributos_pc,Antes   /   2014–2017,7
+1,-6442.66666666667,272.91341986429,12,,,contas_tributos_pc,Antes   /   2014–2017,6
+1,-1571.85714285714,524.915176622543,14,,,contas_tributos_pc,Antes   /   2014–2017,1
+1,-4492.55555555556,408.491758018971,18,,,contas_tributos_pc,Antes   /   2014–2017,4
+1,-2548.76923076923,362.601814415364,13,,,contas_tributos_pc,Depois   /   2018–2019,2
+2,5509,279.804078316395,8,,,contas_tributos_pc,Depois   /   2018–2019,5
+2,7365.28571428572,459.964607539141,14,,,contas_tributos_pc,Depois   /   2018–2019,7
+1,-9559,370.319950730931,16,,,contas_tributos_pc,Depois   /   2018–2019,9
+1,-8450.61538461539,283.676975330858,26,,,contas_tributos_pc,Depois   /   2018–2019,8
+2,3420.77777777778,379.766325428544,9,,,contas_tributos_pc,Depois   /   2018–2019,3
+2,4460.6,501.228656452932,15,,,contas_tributos_pc,Depois   /   2018–2019,4
+1,-5596.85714285714,409.295488746013,14,,,contas_tributos_pc,Depois   /   2018–2019,5
+1,-3564.6875,355.663229299806,16,,,contas_tributos_pc,Depois   /   2018–2019,3
+2,8562.38461538462,360.381506675189,13,,,contas_tributos_pc,Depois   /   2018–2019,8
+2,1666,336.98916451513,9,,,contas_tributos_pc,Depois   /   2018–2019,1
+2,6376.16666666667,305.376991577356,12,,,contas_tributos_pc,Depois   /   2018–2019,6
+2,563.266666666667,408.883556739613,15,,,contas_tributos_pc,Depois   /   2018–2019,0
+1,-602.5,408.731943784768,4,,,contas_tributos_pc,Depois   /   2018–2019,0
+2,2449.46666666667,499.63907971652,15,,,contas_tributos_pc,Depois   /   2018–2019,2
+2,9598.6,1017.36239256631,5,,,contas_tributos_pc,Depois   /   2018–2019,9
+1,-7479.41176470588,342.772768572397,17,,,contas_tributos_pc,Depois   /   2018–2019,7
+1,-6442.66666666667,379.34404164572,12,,,contas_tributos_pc,Depois   /   2018–2019,6
+1,-1571.85714285714,553.67510301296,14,,,contas_tributos_pc,Depois   /   2018–2019,1
+1,-4492.55555555556,448.709725653308,18,,,contas_tributos_pc,Depois   /   2018–2019,4
+1,-2548.76923076923,66.1684150004927,13,,,contas_tributos_pc,Variação   /   depois menos antes,2
+2,5509,50.6755754913995,8,,,contas_tributos_pc,Variação   /   depois menos antes,5
+2,7365.28571428572,90.7250162049111,14,,,contas_tributos_pc,Variação   /   depois menos antes,7
+1,-9559,59.7358821239781,16,,,contas_tributos_pc,Variação   /   depois menos antes,9
+1,-8450.61538461539,36.8950549495572,26,,,contas_tributos_pc,Variação   /   depois menos antes,8
+2,3420.77777777778,29.8922703577066,9,,,contas_tributos_pc,Variação   /   depois menos antes,3
+2,4460.6,93.3843179979619,15,,,contas_tributos_pc,Variação   /   depois menos antes,4
+1,-5596.85714285714,96.3657967791782,14,,,contas_tributos_pc,Variação   /   depois menos antes,5
+1,-3564.6875,49.9380433069948,16,,,contas_tributos_pc,Variação   /   depois menos antes,3
+2,8562.38461538462,90.3144953282332,13,,,contas_tributos_pc,Variação   /   depois menos antes,8
+2,1666,43.1260125035671,9,,,contas_tributos_pc,Variação   /   depois menos antes,1
+2,6376.16666666667,59.7349697653919,12,,,contas_tributos_pc,Variação   /   depois menos antes,6
+2,563.266666666667,73.290977202553,15,,,contas_tributos_pc,Variação   /   depois menos antes,0
+1,-602.5,98.6148222538121,4,,,contas_tributos_pc,Variação   /   depois menos antes,0
+2,2449.46666666667,112.36446243453,15,,,contas_tributos_pc,Variação   /   depois menos antes,2
+2,9598.6,113.412411186462,5,,,contas_tributos_pc,Variação   /   depois menos antes,9
+1,-7479.41176470588,42.120036563167,17,,,contas_tributos_pc,Variação   /   depois menos antes,7
+1,-6442.66666666667,106.43062178143,12,,,contas_tributos_pc,Variação   /   depois menos antes,6
+1,-1571.85714285714,28.7599263904163,14,,,contas_tributos_pc,Variação   /   depois menos antes,1
+1,-4492.55555555556,40.2179676343369,18,,,contas_tributos_pc,Variação   /   depois menos antes,4
+1,-2548.76923076923,2575.00094089171,13,,,contas_despesa_pc,Antes   /   2014–2017,2
+2,5509,2348.8294131716,8,,,contas_despesa_pc,Antes   /   2014–2017,5
+2,7365.28571428572,2911.4630700476,14,,,contas_despesa_pc,Antes   /   2014–2017,7
+1,-9559,3173.1012872988,16,,,contas_despesa_pc,Antes   /   2014–2017,9
+1,-8450.61538461539,2840.71889951492,26,,,contas_despesa_pc,Antes   /   2014–2017,8
+2,3420.77777777778,2913.45739125997,9,,,contas_despesa_pc,Antes   /   2014–2017,3
+2,4460.6,3026.06501613584,15,,,contas_despesa_pc,Antes   /   2014–2017,4
+1,-5596.85714285714,2710.20460980697,14,,,contas_despesa_pc,Antes   /   2014–2017,5
+1,-3564.6875,2415.96319569484,16,,,contas_despesa_pc,Antes   /   2014–2017,3
+2,8562.38461538462,2467.2905774762,13,,,contas_despesa_pc,Antes   /   2014–2017,8
+2,1666,2460.81699158895,9,,,contas_despesa_pc,Antes   /   2014–2017,1
+2,6376.16666666667,2415.55941753652,12,,,contas_despesa_pc,Antes   /   2014–2017,6
+2,563.266666666667,2691.47779440849,15,,,contas_despesa_pc,Antes   /   2014–2017,0
+1,-602.5,2277.27451598644,4,,,contas_despesa_pc,Antes   /   2014–2017,0
+2,2449.46666666667,2758.51419431645,15,,,contas_despesa_pc,Antes   /   2014–2017,2
+2,9598.6,4499.39421892282,5,,,contas_despesa_pc,Antes   /   2014–2017,9
+1,-7479.41176470588,2733.09176156082,17,,,contas_despesa_pc,Antes   /   2014–2017,7
+1,-6442.66666666667,2458.93137032582,12,,,contas_despesa_pc,Antes   /   2014–2017,6
+1,-1571.85714285714,2841.25081615377,14,,,contas_despesa_pc,Antes   /   2014–2017,1
+1,-4492.55555555556,3017.33727143824,18,,,contas_despesa_pc,Antes   /   2014–2017,4
+1,-2548.76923076923,2666.70744940444,13,,,contas_despesa_pc,Depois   /   2018–2019,2
+2,5509,2456.71050344625,8,,,contas_despesa_pc,Depois   /   2018–2019,5
+2,7365.28571428572,2906.28530087713,14,,,contas_despesa_pc,Depois   /   2018–2019,7
+1,-9559,3214.04893755867,16,,,contas_despesa_pc,Depois   /   2018–2019,9
+1,-8450.61538461539,2970.46122763827,26,,,contas_despesa_pc,Depois   /   2018–2019,8
+2,3420.77777777778,3000.84879035553,9,,,contas_despesa_pc,Depois   /   2018–2019,3
+2,4460.6,3181.58538568782,15,,,contas_despesa_pc,Depois   /   2018–2019,4
+1,-5596.85714285714,2897.81570847709,14,,,contas_despesa_pc,Depois   /   2018–2019,5
+1,-3564.6875,2541.04949729505,16,,,contas_despesa_pc,Depois   /   2018–2019,3
+2,8562.38461538462,2452.46194554828,13,,,contas_despesa_pc,Depois   /   2018–2019,8
+2,1666,2677.96832485254,9,,,contas_despesa_pc,Depois   /   2018–2019,1
+2,6376.16666666667,2514.39968240494,12,,,contas_despesa_pc,Depois   /   2018–2019,6
+2,563.266666666667,2792.92360699278,15,,,contas_despesa_pc,Depois   /   2018–2019,0
+1,-602.5,2396.2881782382,4,,,contas_despesa_pc,Depois   /   2018–2019,0
+2,2449.46666666667,3050.82607068897,15,,,contas_despesa_pc,Depois   /   2018–2019,2
+2,9598.6,4362.1132713085,5,,,contas_despesa_pc,Depois   /   2018–2019,9
+1,-7479.41176470588,2870.04842121429,17,,,contas_despesa_pc,Depois   /   2018–2019,7
+1,-6442.66666666667,2631.11051623641,12,,,contas_despesa_pc,Depois   /   2018–2019,6
+1,-1571.85714285714,3116.4578954992,14,,,contas_despesa_pc,Depois   /   2018–2019,1
+1,-4492.55555555556,2987.82780553814,18,,,contas_despesa_pc,Depois   /   2018–2019,4
+1,-2548.76923076923,91.7065085127298,13,,,contas_despesa_pc,Variação   /   depois menos antes,2
+2,5509,107.881090274656,8,,,contas_despesa_pc,Variação   /   depois menos antes,5
+2,7365.28571428572,-5.17776917047214,14,,,contas_despesa_pc,Variação   /   depois menos antes,7
+1,-9559,40.9476502598719,16,,,contas_despesa_pc,Variação   /   depois menos antes,9
+1,-8450.61538461539,129.742328123355,26,,,contas_despesa_pc,Variação   /   depois menos antes,8
+2,3420.77777777778,87.3913990955525,9,,,contas_despesa_pc,Variação   /   depois menos antes,3
+2,4460.6,155.520369551977,15,,,contas_despesa_pc,Variação   /   depois menos antes,4
+1,-5596.85714285714,187.611098670125,14,,,contas_despesa_pc,Variação   /   depois menos antes,5
+1,-3564.6875,125.086301600205,16,,,contas_despesa_pc,Variação   /   depois menos antes,3
+2,8562.38461538462,-14.8286319279164,13,,,contas_despesa_pc,Variação   /   depois menos antes,8
+2,1666,217.151333263587,9,,,contas_despesa_pc,Variação   /   depois menos antes,1
+2,6376.16666666667,98.8402648684166,12,,,contas_despesa_pc,Variação   /   depois menos antes,6
+2,563.266666666667,101.445812584298,15,,,contas_despesa_pc,Variação   /   depois menos antes,0
+1,-602.5,119.013662251767,4,,,contas_despesa_pc,Variação   /   depois menos antes,0
+2,2449.46666666667,292.311876372524,15,,,contas_despesa_pc,Variação   /   depois menos antes,2
+2,9598.6,-137.280947614321,5,,,contas_despesa_pc,Variação   /   depois menos antes,9
+1,-7479.41176470588,136.956659653476,17,,,contas_despesa_pc,Variação   /   depois menos antes,7
+1,-6442.66666666667,172.179145910592,12,,,contas_despesa_pc,Variação   /   depois menos antes,6
+1,-1571.85714285714,275.207079345429,14,,,contas_despesa_pc,Variação   /   depois menos antes,1
+1,-4492.55555555556,-29.5094659001021,18,,,contas_despesa_pc,Variação   /   depois menos antes,4
+1,-2548.76923076923,1351.39960705999,13,,,contas_pessoal_pc,Antes   /   2014–2017,2
+2,5509,1315.96607834091,8,,,contas_pessoal_pc,Antes   /   2014–2017,5
+2,7365.28571428572,1580.36025420369,14,,,contas_pessoal_pc,Antes   /   2014–2017,7
+1,-9559,1673.60312768115,16,,,contas_pessoal_pc,Antes   /   2014–2017,9
+1,-8450.61538461539,1504.73323247051,26,,,contas_pessoal_pc,Antes   /   2014–2017,8
+2,3420.77777777778,1620.35271556579,9,,,contas_pessoal_pc,Antes   /   2014–2017,3
+2,4460.6,1520.33555704089,15,,,contas_pessoal_pc,Antes   /   2014–2017,4
+1,-5596.85714285714,1487.53078266374,14,,,contas_pessoal_pc,Antes   /   2014–2017,5
+1,-3564.6875,1288.55157534435,16,,,contas_pessoal_pc,Antes   /   2014–2017,3
+2,8562.38461538462,1312.86552659276,13,,,contas_pessoal_pc,Antes   /   2014–2017,8
+2,1666,1284.85452672623,9,,,contas_pessoal_pc,Antes   /   2014–2017,1
+2,6376.16666666667,1343.19447533736,12,,,contas_pessoal_pc,Antes   /   2014–2017,6
+2,563.266666666667,1471.64714363245,15,,,contas_pessoal_pc,Antes   /   2014–2017,0
+1,-602.5,1096.7919499177,4,,,contas_pessoal_pc,Antes   /   2014–2017,0
+2,2449.46666666667,1496.35298781153,15,,,contas_pessoal_pc,Antes   /   2014–2017,2
+2,9598.6,2137.46768547297,5,,,contas_pessoal_pc,Antes   /   2014–2017,9
+1,-7479.41176470588,1422.44409660578,17,,,contas_pessoal_pc,Antes   /   2014–2017,7
+1,-6442.66666666667,1317.9419506345,12,,,contas_pessoal_pc,Antes   /   2014–2017,6
+1,-1571.85714285714,1467.80582731509,14,,,contas_pessoal_pc,Antes   /   2014–2017,1
+1,-4492.55555555556,1494.15886659983,18,,,contas_pessoal_pc,Antes   /   2014–2017,4
+1,-2548.76923076923,1497.3842598037,13,,,contas_pessoal_pc,Depois   /   2018–2019,2
+2,5509,1328.99359194093,8,,,contas_pessoal_pc,Depois   /   2018–2019,5
+2,7365.28571428572,1560.21364395862,14,,,contas_pessoal_pc,Depois   /   2018–2019,7
+1,-9559,1823.64225297094,16,,,contas_pessoal_pc,Depois   /   2018–2019,9
+1,-8450.61538461539,1611.34969899126,26,,,contas_pessoal_pc,Depois   /   2018–2019,8
+2,3420.77777777778,1711.91823407125,9,,,contas_pessoal_pc,Depois   /   2018–2019,3
+2,4460.6,1639.01071889849,15,,,contas_pessoal_pc,Depois   /   2018–2019,4
+1,-5596.85714285714,1571.37764987322,14,,,contas_pessoal_pc,Depois   /   2018–2019,5
+1,-3564.6875,1366.83739971111,16,,,contas_pessoal_pc,Depois   /   2018–2019,3
+2,8562.38461538462,1360.67307167717,13,,,contas_pessoal_pc,Depois   /   2018–2019,8
+2,1666,1363.00082660002,9,,,contas_pessoal_pc,Depois   /   2018–2019,1
+2,6376.16666666667,1444.21139723105,12,,,contas_pessoal_pc,Depois   /   2018–2019,6
+2,563.266666666667,1547.98472577764,15,,,contas_pessoal_pc,Depois   /   2018–2019,0
+1,-602.5,1188.70396718429,4,,,contas_pessoal_pc,Depois   /   2018–2019,0
+2,2449.46666666667,1643.19280802394,15,,,contas_pessoal_pc,Depois   /   2018–2019,2
+2,9598.6,2138.04243808635,5,,,contas_pessoal_pc,Depois   /   2018–2019,9
+1,-7479.41176470588,1538.11931197009,17,,,contas_pessoal_pc,Depois   /   2018–2019,7
+1,-6442.66666666667,1382.85858053569,12,,,contas_pessoal_pc,Depois   /   2018–2019,6
+1,-1571.85714285714,1545.59383378117,14,,,contas_pessoal_pc,Depois   /   2018–2019,1
+1,-4492.55555555556,1526.35586070261,18,,,contas_pessoal_pc,Depois   /   2018–2019,4
+1,-2548.76923076923,145.984652743706,13,,,contas_pessoal_pc,Variação   /   depois menos antes,2
+2,5509,13.0275136000194,8,,,contas_pessoal_pc,Variação   /   depois menos antes,5
+2,7365.28571428572,-20.1466102450697,14,,,contas_pessoal_pc,Variação   /   depois menos antes,7
+1,-9559,150.039125289788,16,,,contas_pessoal_pc,Variação   /   depois menos antes,9
+1,-8450.61538461539,106.616466520744,26,,,contas_pessoal_pc,Variação   /   depois menos antes,8
+2,3420.77777777778,91.56551850546,9,,,contas_pessoal_pc,Variação   /   depois menos antes,3
+2,4460.6,118.675161857603,15,,,contas_pessoal_pc,Variação   /   depois menos antes,4
+1,-5596.85714285714,83.8468672094792,14,,,contas_pessoal_pc,Variação   /   depois menos antes,5
+1,-3564.6875,78.2858243667626,16,,,contas_pessoal_pc,Variação   /   depois menos antes,3
+2,8562.38461538462,47.807545084416,13,,,contas_pessoal_pc,Variação   /   depois menos antes,8
+2,1666,78.1462998737956,9,,,contas_pessoal_pc,Variação   /   depois menos antes,1
+2,6376.16666666667,101.01692189369,12,,,contas_pessoal_pc,Variação   /   depois menos antes,6
+2,563.266666666667,76.3375821451945,15,,,contas_pessoal_pc,Variação   /   depois menos antes,0
+1,-602.5,91.9120172665935,4,,,contas_pessoal_pc,Variação   /   depois menos antes,0
+2,2449.46666666667,146.839820212413,15,,,contas_pessoal_pc,Variação   /   depois menos antes,2
+2,9598.6,0.574752613381907,5,,,contas_pessoal_pc,Variação   /   depois menos antes,9
+1,-7479.41176470588,115.67521536431,17,,,contas_pessoal_pc,Variação   /   depois menos antes,7
+1,-6442.66666666667,64.916629901194,12,,,contas_pessoal_pc,Variação   /   depois menos antes,6
+1,-1571.85714285714,77.78800646608,14,,,contas_pessoal_pc,Variação   /   depois menos antes,1
+1,-4492.55555555556,32.1969941027728,18,,,contas_pessoal_pc,Variação   /   depois menos antes,4

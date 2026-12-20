@@ -1,0 +1,4 @@
+Coloque aqui os arquivos do Finbra baixados no site do Siconfi (ver README, rota A):
+receitas_2014.zip ... receitas_2020.zip   (Contas Anuais, Anexo I-C, todos os municípios)
+despesas_2014.zip ... despesas_2020.zip   (Contas Anuais, Anexo I-D, todos os municípios)
+Serve .zip (como o site entrega) ou .csv.

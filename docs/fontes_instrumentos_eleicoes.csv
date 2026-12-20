@@ -1,0 +1,9 @@
+﻿arquivo,url,bytes,sha256,data_leitura,verificacao
+siconv_convenio.zip,https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_convenio.zip,18639904,5636b50e251e99ad5b617e68f9cf5e4c83eebe4ad3deae6318059d9e2b5773bb,2026-12-19,Leitura do CSV e agregação em R
+siconv_desembolso.zip,https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_desembolso.zip,17298901,1e19424b70fb0372d8c55450fd51b60379b4731e8913843f2e14e6e064b7d907,2026-12-19,Leitura do CSV e agregação em R
+siconv_proposta.zip,https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_proposta.zip,206827087,e0de08fd798793170e31fa47143bac7892c1ac182a05d4062fb3885f38c7075e,2026-12-19,Leitura do CSV e agregação em R
+consulta_cand_2012.zip,https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2012.zip,116046656,bf205075f34b7f04c902eeee36abfd3628efc2f0ee02ece0a29142e84a07e94e,2026-12-19,Leitura do CSV e agregação em R
+consulta_cand_2016.zip,https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2016.zip,140136131,9fd0066979b45172870eca4f5434131d019d87f6018002a241e91d2c91658be1,2026-12-19,Leitura do CSV e agregação em R
+consulta_cand_2020.zip,https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2020.zip,85384126,8079b01adfa406ebe38ff1617abc835f0f5f8d09d18032c410fee04427baea26,2026-12-19,Leitura do CSV e agregação em R
+consulta_cand_2024.zip,https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2024.zip,78681470,c0fa879157e16eb6081a42e7c4e9afb64a7ead19f7d1d488ae065bf01a28766b,2026-12-19,Leitura do CSV e agregação em R
+municipio_tse_ibge.zip,https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip,139069,3231aa42d1db9358749668c3dde16ef7a2c377be9d3bbe0f95bbe57ba083c930,2026-12-19,Leitura do CSV e agregação em R

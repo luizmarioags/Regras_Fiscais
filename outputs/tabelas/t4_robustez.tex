@@ -1,0 +1,28 @@
+% requer \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\small
+\caption{Robustez}
+\label{tab:t4_robustez}
+\begin{tabular}{lrrrr}
+\toprule
+Especificação & Convênio (0/1) & Convênios R\$ pc & Déficit R\$ pc & Hiato R\$ pc \\
+\midrule
+Principal & -0,03 (0,06) & 3,74 (11,00) & 7,19 (36,54) & 11,07 (47,51) \\
+Banda de 900 hab. antes do FPM & -- & -- & -- & -- \\
+Sem a faixa seguinte do FPM & -0,00 (0,14) & 26,88** (11,92) & -63,91 (52,37) & 44,06 (59,86) \\
+Efeito fixo de município & -0,04 (0,06) & 1,96 (10,83) & 8,15 (36,57) & 17,16 (47,16) \\
+Núcleo triangular & -0,03 (0,07) & -1,11 (12,28) & -10,30 (35,66) & -4,73 (50,08) \\
+Metade da banda & -0,06 (0,09) & -0,01 (16,25) & -0,84 (47,71) & -22,18 (67,53) \\
+Exclui até 500 hab. do corte & -0,04 (0,07) & 1,01 (12,31) & 12,65 (41,07) & 9,40 (52,54) \\
+Exclui até 1.000 hab. do corte & -0,03 (0,07) & 4,12 (14,09) & -26,00 (41,16) & -6,80 (57,08) \\
+Controla FPM per capita & -0,03 (0,06) & 3,44 (10,93) & 7,12 (36,50) & 12,69 (47,54) \\
+Sem winsorização & -0,03 (0,06) & 0,78 (14,59) & 28,70 (42,54) & -12,78 (66,90) \\
+Painel completo & -0,01 (0,06) & -0,03 (9,62) & 4,25 (39,04) & 15,77 (50,08) \\
+Só 2018 & -0,02 (0,07) & 2,55 (11,98) & -5,48 (43,92) & 38,20 (46,54) \\
+Inclui 2020 & -0,04 (0,06) & 2,01 (10,63) & 11,04 (38,84) & -5,94 (52,78) \\
+\bottomrule
+\end{tabular}
+
+\par\medskip\parbox{0.95\linewidth}{\footnotesize Erros-padrão agrupados por município entre parênteses. * p<0,10; ** p<0,05; *** p<0,01. Valores em reais de 2019 (IPCA).}
+\end{table}

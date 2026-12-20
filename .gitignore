@@ -1,0 +1,30 @@
+# R e editores
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.bak
+*.parcial
+
+# Dados brutos: baixados pelos scripts
+data/raw/*
+!data/raw/finbra/
+data/raw/finbra/*
+!data/raw/finbra/LEIA-ME.txt
+data/processed/*
+!data/processed/painel.csv
+
+# Simulação
+data_simulado/
+outputs_simulado/
+
+# Painéis intermediários, refeitos por run_all.R --de=3
+outputs/arcabouco/painel_exposicao.csv
+outputs/convenios/painel_instrumentos.csv
+outputs/recente/base_recente.csv
+
+# Controle de execução
+outputs/progresso*.csv
+outputs/execucao.log
+outputs/retomada.rds
+outputs/siconfi/progresso.csv
