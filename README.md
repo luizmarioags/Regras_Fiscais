@@ -114,8 +114,13 @@ A Lei 13.602, de 9/1/2018, incluiu o § 12 no art. 74 da LDO de 2018.
 | 2018 | Assina inadimplente; recebe só depois de regularizar | Depois |
 | 2019 | Mesma regra (LDO de 2019, art. 78, § 10, incluído pela Lei 13.857/2019, com o ano já em curso) | Depois |
 | 2020 | Assina e recebe (Lei 13.898/2019, art. 76, parágrafo único) | Só robustez, por causa da Covid |
-
-`Y = d0 + d1 X + S(g0 + g1 X) + T[a0 + a1 X + S(b0 + b1 X)] + e`, com |X| <= h
+```math
+Y = d0 + d1 X + S(g0 + g1 X) + T[a0 + a1 X + S(b0 + b1 X)] + e
+``` 
+com 
+```math
+|X| <= h
+``` 
 
 `S` indica até 50 mil habitantes em 2017, `T` indica 2018-2019 e `X` é a população menos 50 mil. O efeito é `b0`. A diferença no
 tempo desconta o que já mudava no corte, como o número de vereadores e o teto do subsídio deles. A banda vem de validação
